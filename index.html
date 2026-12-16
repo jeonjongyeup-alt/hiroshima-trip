@@ -126,6 +126,7 @@
   .day-head .d{font-size:13px;font-weight:800}
   .day-head .date{font-size:11.5px;color:var(--ink-3);font-weight:600}
   .tl{list-style:none;margin:0;padding:0}
+  .tlwrap > .tl[hidden]{display:none}
   .tl li{position:relative;padding:0 0 12px 62px;min-height:34px}
   .tl li::before{
     content:"";position:absolute;left:49px;top:6px;bottom:-2px;width:2px;background:var(--line)
@@ -1156,7 +1157,12 @@
               <div class="d2row"><span class="d2lb">시내 복귀</span><button type="button" class="d2b" data-pick="tram" aria-pressed="true">🚋 전차 직통<small>패스 · 약 60분</small></button><button type="button" class="d2b" data-pick="jr" aria-pressed="false">🚄 JR+전차<small><span class="pr">330엔</span> · 30분 단축</small></button></div>
               <p class="d2note" id="d2note"></p>
             </div>
-            <ul class="tl" id="day2tl"></ul>
+            <div class="tlwrap" id="day2tl">
+              <ul class="tl" data-combo="peak_tram"><li data-sid="d2_depart"><button type="button" class="plk" data-plan="plan_chk_d2_depart" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="08:55">08:55</span><div class="ti">네스트 호텔 출발 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> 2호선<span class="paytag card">패스 <span class="pr">1,000엔</span></span></div><div class="tx">도보 4분 · 2호선 승강장 · 宮島線 <span class="jp">(미야지마선)</span> 직통 · MOBIRY 24시간 패스 — 첫 탑승 <b>Activate</b> 후 24시간</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85">📍 広島駅(히로시마에키 = 히로시마역) 전차 2호선 지도</a></div></li><li data-sid="d2_tram"><button type="button" class="plk" data-plan="plan_chk_d2_tram" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="09:04">09:04</span><div class="ti">広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> → 広電宮島口 <span class="jp">(히로덴 미야지마구치 = 히로덴 미야지마 입구)</span></div><div class="tx">실제 전차 72분 · 차내에서 패스 화면 제시(스크린샷 탑승 불가) → <b><span data-arr="d2_tram">10:16</span> 도착</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85">📍 広電宮島口(히로덴 미야지마구치 = 히로덴 미야지마 입구) 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_tram">🕒 시간표</button></div></li><li data-sid="d2_ferry"><button type="button" class="plk" data-plan="plan_chk_d2_ferry" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="10:35">10:35</span><div class="ti">宮島松大汽船 <span class="jp">(미야지마 마쓰다이 기선)</span> → 미야지마<span class="paytag card">패스 포함</span></div><div class="tx">전차역 바로 앞 선착장 · 10분 항해 · JR 페리보다 한산 · 宮島訪問税 <span class="jp">(미야지마 호몬제이 = 방문세)</span> <span class="pr">100엔</span>도 패스에 포함 → <b><span data-arr="d2_ferry">10:45</span> 도착</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E6%9D%BE%E5%A4%A7%E6%B1%BD%E8%88%B9+%E5%AE%AE%E5%B3%B6%E5%8F%A3%E6%A1%9F%E6%A9%8B">📍 宮島松大汽船(미야지마 마쓰다이 기선 = 미야지마 마쓰다이 배) 선착장 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_ferry">🕒 시간표</button></div></li><li data-sid="d2_ropeway"><button type="button" class="plk" data-plan="plan_chk_d2_ropeway" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:10">11:10</span><div class="ti">宮島ロープウエー 紅葉谷駅 <span class="jp">(모미지다니 = 단풍골)</span><span class="paytag card">왕복 <span class="pr">2,000엔</span> · 카드·IC·PayPay</span></div><div class="tx">宮島桟橋 <span class="jp">(미야지마 산바시 = 미야지마 부두)</span> 건너편에서 도보 18~20분 · <b>무료 셔틀 11:10 → 11:13</b> — <b>10:45 도착하면 11:10 셔틀을 기다리지 말고 바로 걸어가면 11:05쯤</b>(18~20분) 먼저 도착<br>紅葉谷線(8인승·1분 간격) → 榾木駅 <span class="jp">(호타기 = 그루터기)</span> 환승</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC+%E7%B4%85%E8%91%89%E8%B0%B7%E9%A7%85">📍 宮島ロープウエー 紅葉谷駅(모미지다니 = 단풍골) 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_ropeway">🕒 시간표</button></div></li><li data-sid="d2_peak"><button type="button" class="plk" data-plan="plan_chk_d2_peak" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:30">11:30</span><div class="ti">弥山 정상 <span class="jp">(미센 = 미산, 표고 535m)</span> 왕복</div><div class="tx">獅子岩駅에서 도보 편도 30분 · 三鬼堂 <span class="jp">(산키도)</span>·霊火堂 <span class="jp">(레이카도)</span> 경유 · 정상 20분 → <b>12:50 로프웨이 하산 · 13:10 셔틀</b></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%8B%AE%E5%AD%90%E5%B2%A9%E9%A7%85+%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4">📍 獅子岩駅(시시이와 = 사자바위) 로프웨이 산 위 역 지도</a></div></li><li data-sid="d2_cafe"><button type="button" class="plk" data-plan="plan_chk_d2_cafe" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="13:20">13:20</span><div class="ti">미야지마 카페 · 宮島珈琲 <span class="jp">(미야지마 커피)</span><span class="paytag card">카드·IC·QR</span></div><div class="tx">表参道 <span class="jp">(오모테산도 = 앞 참배길)</span> 2층 창가석 · 09:00~18:00 · 대안 サラスヴァティ <span class="jp">(사라스바티)</span>: 카드 불가·IC·QR, 09:30~19:00</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E7%8F%88%E7%90%B2">☕ 宮島珈琲(미야지마 코-히 = 미야지마 커피) 지도</a></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B5%E3%83%A9%E3%82%B9%E3%83%B4%E3%82%A1%E3%83%86%E3%82%A3+%E5%AE%AE%E5%B3%B6">☕ サラスヴァティ(사라스바티) 지도</a></div></li><li data-sid="d2_shrine"><button type="button" class="plk" data-plan="plan_chk_d2_shrine" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="14:00">14:00</span><div class="ti">厳島神社 <span class="jp">(이쓰쿠시마 진자 = 이쓰쿠시마 신사)</span><span class="paytag cash">입장 <span class="pr">300엔</span></span></div><div class="tx"><b>만조 15:59</b>(280cm) — 13~15시가 물 위 신사 · 간조 09:33(122cm)에는 大鳥居 <span class="jp">(오토리이 = 큰 도리이)</span>까지 걸어갈 수 없음</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E5%AE%AE%E5%B3%B6">📍 厳島神社(이쓰쿠시마 진자 = 이쓰쿠시마 신사) 지도</a></div></li><li data-sid="d2_return"><button type="button" class="plk" data-plan="plan_chk_d2_return" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="15:00">15:00</span><div class="ti">기선 → 広電宮島口 <span class="jp">(히로덴 미야지마구치 = 히로덴 미야지마 입구)</span> → 2호선 전차 → 原爆ドーム前 <span class="jp">(겐바쿠 도무 마에 = 원폭돔 앞)</span><span class="paytag card">패스</span></div><div class="tx">페리 10분 + 전차 51분(히로시마역까지 66분) · 패스라 추가요금 없음 — 출발·도착 시각은 🕒 시간표</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85">📍 宮島口(미야지마구치 = 미야지마 입구) · 広電宮島口(히로덴 미야지마구치) 승강장 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_return_tram">🕒 시간표</button></div></li><li data-sid="d2_arrive"><button type="button" class="plk" data-plan="plan_chk_d2_arrive" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="16:09">16:09</span><div class="ti">原爆ドーム前 <span class="jp">(겐바쿠 도무 마에 = 원폭돔 앞)</span> 도착 <span class="jp">(전차 또는 JR+전차)</span></div><div class="tx">紙屋町 <span class="jp">(가미야초 = 종이 가게 거리)</span> 하차도 같은 구역 · 4인 도보 이동</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6">📍 原爆ドーム前(겐바쿠 도무 마에 = 원폭돔 앞) 지도</a></div></li><li data-sid="d2_lunch"><button type="button" class="plk" data-plan="plan_chk_d2_lunch" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="16:35">16:35</span><div class="ti">오코노미야키 · 長田屋 <span class="jp">(나가타야)</span><span class="paytag cash">현금·카드</span></div><div class="tx">11:00~20:00 연속영업 · 워크인 · 4명은 나눠 앉을 수 있음 · もみじ亭 <span class="jp">(모미지테이 = 단풍정)</span>은 16~17시 브레이크</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%95%B7%E7%94%B0%E5%B1%8B+%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA">📍 長田屋(나가타야) 오코노미야키 지도</a></div></li><li data-sid="d2_dome"><button type="button" class="plk" data-plan="plan_chk_d2_dome" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="17:45">17:45</span><div class="ti">原爆ドーム · 平和記念公園 <span class="paytag card">무료</span></div><div class="tx">외관·공원 산책은 무료 · 자료관 내부는 16:30 매표 마감으로 <b>불가</b> · 야경 좋음</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6">📍 原爆ドーム(겐바쿠 도무 = 원폭 돔) · 平和記念公園(헤이와키넨 코-엔 = 평화공원) 지도</a></div></li><li data-sid="d2_castle"><button type="button" class="plk" data-plan="plan_chk_d2_castle" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="18:30">18:30</span><div class="ti">広島城 <span class="jp">(히로시마조 = 히로시마성)</span> 외관<span class="paytag card">무료</span></div><div class="tx">천수각은 2026-03 폐관 · 二の丸 <span class="jp">(니노마루 = 둘째 성곽)</span> 16:00 입장 마감이라 외관·해자만</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E5%9F%8E">📍 広島城(히로시마조 = 히로시마성) 지도</a></div></li><li data-sid="d2_shopping"><button type="button" class="plk" data-plan="plan_chk_d2_shopping" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="18:50">18:50</span><div class="ti">本通 <span class="jp">(혼도리 = 본통)</span>·ekie 쇼핑<span class="paytag card">카드·면세</span></div><div class="tx">전차 <span class="pr">240엔</span> 12분 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> · ekie 2F おみやげ館 <span class="jp">(오미야게칸 = 기념품관)</span>에서 선물·면세를 한 번에(세전 <span class="pr">5,000엔</span>+)</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E6%9C%AC%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97">📍 本通(혼도리 = 본통) 상점가 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_shopping">🕒 시간표</button></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85+ekie">📍 ekie(에키에 = 역 빌딩) 지도</a></div></li><li data-sid="d2_hotel"><button type="button" class="plk" data-plan="plan_chk_d2_hotel" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="20:20">20:20</span><div class="ti">숙소 들러 짐 정리</div><div class="tx">네스트 호텔(역 남구 도보 4분) · 상온 선물은 캐리어에 넣고 문치로</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=NEST+HOTEL+HIROSHIMA+EKIMAE+3-11+Kojinmachi+Minami-ku">📍 네스트 호텔(숙소) 지도</a></div></li><li data-sid="d2_dinner"><button type="button" class="plk" data-plan="plan_chk_d2_dinner" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="20:40">20:40</span><div class="ti">焼肉むんち <span class="jp">(야키니쿠 문치)</span><span class="it-tag ok">확정</span><span class="paytag card">VISA·Master OK</span></div><div class="tx"><b>20:30까지 도착</b>(20:40 예약 · 10분 전) · 4명 · 2H 무제한 음료 코스 1인 <span class="pr">6,500엔</span>(총 <span class="pr">26,000엔</span>) · 취소 마감 12/17 17:00</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E3%82%80%E3%82%93%E3%81%A1+%E5%BA%83%E5%B3%B6">📍 焼肉むんち(야키니쿠 문치 = 고기구이 문치) 지도 열기</a></div></li></ul>
+              <ul class="tl" data-combo="peak_jr" hidden><li data-sid="d2_depart"><button type="button" class="plk" data-plan="plan_chk_d2_depart" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="08:55">08:55</span><div class="ti">네스트 호텔 출발 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> 2호선<span class="paytag card">패스 <span class="pr">1,000엔</span></span></div><div class="tx">도보 4분 · 2호선 승강장 · 宮島線 <span class="jp">(미야지마선)</span> 직통 · MOBIRY 24시간 패스 — 첫 탑승 <b>Activate</b> 후 24시간</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85">📍 広島駅(히로시마에키 = 히로시마역) 전차 2호선 지도</a></div></li><li data-sid="d2_tram"><button type="button" class="plk" data-plan="plan_chk_d2_tram" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="09:04">09:04</span><div class="ti">広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> → 広電宮島口 <span class="jp">(히로덴 미야지마구치 = 히로덴 미야지마 입구)</span></div><div class="tx">실제 전차 72분 · 차내에서 패스 화면 제시(스크린샷 탑승 불가) → <b><span data-arr="d2_tram">10:16</span> 도착</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85">📍 広電宮島口(히로덴 미야지마구치 = 히로덴 미야지마 입구) 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_tram">🕒 시간표</button></div></li><li data-sid="d2_ferry"><button type="button" class="plk" data-plan="plan_chk_d2_ferry" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="10:35">10:35</span><div class="ti">宮島松大汽船 <span class="jp">(미야지마 마쓰다이 기선)</span> → 미야지마<span class="paytag card">패스 포함</span></div><div class="tx">전차역 바로 앞 선착장 · 10분 항해 · JR 페리보다 한산 · 宮島訪問税 <span class="jp">(미야지마 호몬제이 = 방문세)</span> <span class="pr">100엔</span>도 패스에 포함 → <b><span data-arr="d2_ferry">10:45</span> 도착</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E6%9D%BE%E5%A4%A7%E6%B1%BD%E8%88%B9+%E5%AE%AE%E5%B3%B6%E5%8F%A3%E6%A1%9F%E6%A9%8B">📍 宮島松大汽船(미야지마 마쓰다이 기선 = 미야지마 마쓰다이 배) 선착장 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_ferry">🕒 시간표</button></div></li><li data-sid="d2_ropeway"><button type="button" class="plk" data-plan="plan_chk_d2_ropeway" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:10">11:10</span><div class="ti">宮島ロープウエー 紅葉谷駅 <span class="jp">(모미지다니 = 단풍골)</span><span class="paytag card">왕복 <span class="pr">2,000엔</span> · 카드·IC·PayPay</span></div><div class="tx">宮島桟橋 <span class="jp">(미야지마 산바시 = 미야지마 부두)</span> 건너편에서 도보 18~20분 · <b>무료 셔틀 11:10 → 11:13</b> — <b>10:45 도착하면 11:10 셔틀을 기다리지 말고 바로 걸어가면 11:05쯤</b>(18~20분) 먼저 도착<br>紅葉谷線(8인승·1분 간격) → 榾木駅 <span class="jp">(호타기 = 그루터기)</span> 환승</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC+%E7%B4%85%E8%91%89%E8%B0%B7%E9%A7%85">📍 宮島ロープウエー 紅葉谷駅(모미지다니 = 단풍골) 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_ropeway">🕒 시간표</button></div></li><li data-sid="d2_peak"><button type="button" class="plk" data-plan="plan_chk_d2_peak" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:30">11:30</span><div class="ti">弥山 정상 <span class="jp">(미센 = 미산, 표고 535m)</span> 왕복</div><div class="tx">獅子岩駅에서 도보 편도 30분 · 三鬼堂 <span class="jp">(산키도)</span>·霊火堂 <span class="jp">(레이카도)</span> 경유 · 정상 20분 → <b>12:50 로프웨이 하산 · 13:10 셔틀</b></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%8B%AE%E5%AD%90%E5%B2%A9%E9%A7%85+%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4">📍 獅子岩駅(시시이와 = 사자바위) 로프웨이 산 위 역 지도</a></div></li><li data-sid="d2_cafe"><button type="button" class="plk" data-plan="plan_chk_d2_cafe" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="13:20">13:20</span><div class="ti">미야지마 카페 · 宮島珈琲 <span class="jp">(미야지마 커피)</span><span class="paytag card">카드·IC·QR</span></div><div class="tx">表参道 <span class="jp">(오모테산도 = 앞 참배길)</span> 2층 창가석 · 09:00~18:00 · 대안 サラスヴァティ <span class="jp">(사라스바티)</span>: 카드 불가·IC·QR, 09:30~19:00</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E7%8F%88%E7%90%B2">☕ 宮島珈琲(미야지마 코-히 = 미야지마 커피) 지도</a></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B5%E3%83%A9%E3%82%B9%E3%83%B4%E3%82%A1%E3%83%86%E3%82%A3+%E5%AE%AE%E5%B3%B6">☕ サラスヴァティ(사라스바티) 지도</a></div></li><li data-sid="d2_shrine"><button type="button" class="plk" data-plan="plan_chk_d2_shrine" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="14:00">14:00</span><div class="ti">厳島神社 <span class="jp">(이쓰쿠시마 진자 = 이쓰쿠시마 신사)</span><span class="paytag cash">입장 <span class="pr">300엔</span></span></div><div class="tx"><b>만조 15:59</b>(280cm) — 13~15시가 물 위 신사 · 간조 09:33(122cm)에는 大鳥居 <span class="jp">(오토리이 = 큰 도리이)</span>까지 걸어갈 수 없음</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E5%AE%AE%E5%B3%B6">📍 厳島神社(이쓰쿠시마 진자 = 이쓰쿠시마 신사) 지도</a></div></li><li data-sid="d2_return"><button type="button" class="plk" data-plan="plan_chk_d2_return" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="15:00">15:00</span><div class="ti">기선 → JR 宮島口 <span class="jp">(미야지마구치 = 미야지마 입구)</span> → 西広島 <span class="jp">(니시히로시마 = 서쪽 히로시마)</span> 환승<span class="paytag mix">JR <span class="pr">330엔</span> · IC/현금</span></div><div class="tx">페리 10분 + JR 19분 + 전차 15분(패스) = 환승 포함 약 45분 · 전차 직통보다 <b>20~25분 단축</b> — 시각은 🕒 시간표</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85">📍 宮島口(미야지마구치 = 미야지마 입구) · 広電宮島口(히로덴 미야지마구치) 승강장 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_return_jr">🕒 시간표</button></div></li><li data-sid="d2_arrive"><button type="button" class="plk" data-plan="plan_chk_d2_arrive" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="15:55">15:55</span><div class="ti">原爆ドーム前 <span class="jp">(겐바쿠 도무 마에 = 원폭돔 앞)</span> 도착 <span class="jp">(전차 또는 JR+전차)</span></div><div class="tx">紙屋町 <span class="jp">(가미야초 = 종이 가게 거리)</span> 하차도 같은 구역 · 4인 도보 이동</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6">📍 原爆ドーム前(겐바쿠 도무 마에 = 원폭돔 앞) 지도</a></div></li><li data-sid="d2_lunch"><button type="button" class="plk" data-plan="plan_chk_d2_lunch" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="16:05">16:05</span><div class="ti">오코노미야키 · 長田屋 <span class="jp">(나가타야)</span><span class="paytag cash">현금·카드</span></div><div class="tx">11:00~20:00 연속영업 · 워크인 · 4명은 나눠 앉을 수 있음 · もみじ亭 <span class="jp">(모미지테이 = 단풍정)</span>은 16~17시 브레이크</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%95%B7%E7%94%B0%E5%B1%8B+%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA">📍 長田屋(나가타야) 오코노미야키 지도</a></div></li><li data-sid="d2_museum"><button type="button" class="plk" data-plan="plan_chk_d2_museum" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="16:25">16:25</span><div class="ti">平和記念資料館 <span class="jp">(헤이와키넨시료칸 = 평화기념자료관)</span><span class="paytag mix"><span class="pr">200엔</span> · 16:30 매표 마감</span></div><div class="tx">12월 16:30 이후는 현장 발권 마감(WEB 예약만) — <b>16:30 전 매표 필수</b> · 입장은 17:30까지 · 카드·현금</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8">📍 平和記念資料館(헤이와키넨시료칸 = 평화기념자료관) 지도</a></div></li><li data-sid="d2_dome"><button type="button" class="plk" data-plan="plan_chk_d2_dome" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="17:35">17:35</span><div class="ti">原爆ドーム · 平和記念公園 <span class="paytag card">무료</span></div><div class="tx">資料館에서 이어서 도보 3분 · 공원 산책 무료</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6">📍 原爆ドーム(겐바쿠 도무 = 원폭 돔) · 平和記念公園(헤이와키넨 코-엔 = 평화공원) 지도</a></div></li><li data-sid="d2_castle"><button type="button" class="plk" data-plan="plan_chk_d2_castle" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="18:20">18:20</span><div class="ti">広島城 <span class="jp">(히로시마조 = 히로시마성)</span> 외관<span class="paytag card">무료</span></div><div class="tx">천수각은 2026-03 폐관 · 二の丸 <span class="jp">(니노마루 = 둘째 성곽)</span> 16:00 입장 마감이라 외관·해자만</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E5%9F%8E">📍 広島城(히로시마조 = 히로시마성) 지도</a></div></li><li data-sid="d2_shopping"><button type="button" class="plk" data-plan="plan_chk_d2_shopping" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="18:50">18:50</span><div class="ti">本通 <span class="jp">(혼도리 = 본통)</span>·ekie 쇼핑<span class="paytag card">카드·면세</span></div><div class="tx">전차 <span class="pr">240엔</span> 12분 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> · ekie 2F おみやげ館 <span class="jp">(오미야게칸 = 기념품관)</span>에서 선물·면세를 한 번에(세전 <span class="pr">5,000엔</span>+)</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E6%9C%AC%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97">📍 本通(혼도리 = 본통) 상점가 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_shopping">🕒 시간표</button></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85+ekie">📍 ekie(에키에 = 역 빌딩) 지도</a></div></li><li data-sid="d2_hotel"><button type="button" class="plk" data-plan="plan_chk_d2_hotel" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="20:20">20:20</span><div class="ti">숙소 들러 짐 정리</div><div class="tx">네스트 호텔(역 남구 도보 4분) · 상온 선물은 캐리어에 넣고 문치로</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=NEST+HOTEL+HIROSHIMA+EKIMAE+3-11+Kojinmachi+Minami-ku">📍 네스트 호텔(숙소) 지도</a></div></li><li data-sid="d2_dinner"><button type="button" class="plk" data-plan="plan_chk_d2_dinner" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="20:40">20:40</span><div class="ti">焼肉むんち <span class="jp">(야키니쿠 문치)</span><span class="it-tag ok">확정</span><span class="paytag card">VISA·Master OK</span></div><div class="tx"><b>20:30까지 도착</b>(20:40 예약 · 10분 전) · 4명 · 2H 무제한 음료 코스 1인 <span class="pr">6,500엔</span>(총 <span class="pr">26,000엔</span>) · 취소 마감 12/17 17:00</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E3%82%80%E3%82%93%E3%81%A1+%E5%BA%83%E5%B3%B6">📍 焼肉むんち(야키니쿠 문치 = 고기구이 문치) 지도 열기</a></div></li></ul>
+              <ul class="tl" data-combo="view_tram" hidden><li data-sid="d2_depart"><button type="button" class="plk" data-plan="plan_chk_d2_depart" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="08:55">08:55</span><div class="ti">네스트 호텔 출발 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> 2호선<span class="paytag card">패스 <span class="pr">1,000엔</span></span></div><div class="tx">도보 4분 · 2호선 승강장 · 宮島線 <span class="jp">(미야지마선)</span> 직통 · MOBIRY 24시간 패스 — 첫 탑승 <b>Activate</b> 후 24시간</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85">📍 広島駅(히로시마에키 = 히로시마역) 전차 2호선 지도</a></div></li><li data-sid="d2_tram"><button type="button" class="plk" data-plan="plan_chk_d2_tram" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="09:04">09:04</span><div class="ti">広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> → 広電宮島口 <span class="jp">(히로덴 미야지마구치 = 히로덴 미야지마 입구)</span></div><div class="tx">실제 전차 72분 · 차내에서 패스 화면 제시(스크린샷 탑승 불가) → <b><span data-arr="d2_tram">10:16</span> 도착</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85">📍 広電宮島口(히로덴 미야지마구치 = 히로덴 미야지마 입구) 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_tram">🕒 시간표</button></div></li><li data-sid="d2_ferry"><button type="button" class="plk" data-plan="plan_chk_d2_ferry" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="10:35">10:35</span><div class="ti">宮島松大汽船 <span class="jp">(미야지마 마쓰다이 기선)</span> → 미야지마<span class="paytag card">패스 포함</span></div><div class="tx">전차역 바로 앞 선착장 · 10분 항해 · JR 페리보다 한산 · 宮島訪問税 <span class="jp">(미야지마 호몬제이 = 방문세)</span> <span class="pr">100엔</span>도 패스에 포함 → <b><span data-arr="d2_ferry">10:45</span> 도착</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E6%9D%BE%E5%A4%A7%E6%B1%BD%E8%88%B9+%E5%AE%AE%E5%B3%B6%E5%8F%A3%E6%A1%9F%E6%A9%8B">📍 宮島松大汽船(미야지마 마쓰다이 기선 = 미야지마 마쓰다이 배) 선착장 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_ferry">🕒 시간표</button></div></li><li data-sid="d2_ropeway"><button type="button" class="plk" data-plan="plan_chk_d2_ropeway" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:10">11:10</span><div class="ti">宮島ロープウエー 紅葉谷駅 <span class="jp">(모미지다니 = 단풍골)</span><span class="paytag card">왕복 <span class="pr">2,000엔</span> · 카드·IC·PayPay</span></div><div class="tx">宮島桟橋 <span class="jp">(미야지마 산바시 = 미야지마 부두)</span> 건너편에서 도보 18~20분 · <b>무료 셔틀 11:10 → 11:13</b> — <b>10:45 도착하면 11:10 셔틀을 기다리지 말고 바로 걸어가면 11:05쯤</b>(18~20분) 먼저 도착<br>紅葉谷線(8인승·1분 간격) → 榾木駅 <span class="jp">(호타기 = 그루터기)</span> 환승</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC+%E7%B4%85%E8%91%89%E8%B0%B7%E9%A7%85">📍 宮島ロープウエー 紅葉谷駅(모미지다니 = 단풍골) 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_ropeway">🕒 시간표</button></div></li><li data-sid="d2_view"><button type="button" class="plk" data-plan="plan_chk_d2_view" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:30">11:30</span><div class="ti">獅子岩駅 전망대 <span class="jp">(시시이와 = 사자바위)</span></div><div class="tx">瀬戸内海 <span class="jp">(세토나이카이 = 세토 내해)</span>·大鳥居 조망 · 전망대까지 도보 5분 · 남는 시간 섬 산책 → <b>12:20 하산</b></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%8B%AE%E5%AD%90%E5%B2%A9%E9%A7%85+%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4">📍 獅子岩駅(시시이와 = 사자바위) 전망대 지도</a></div></li><li data-sid="d2_cafe"><button type="button" class="plk" data-plan="plan_chk_d2_cafe" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="12:30">12:30</span><div class="ti">미야지마 카페 · 宮島珈琲 <span class="jp">(미야지마 커피)</span><span class="paytag card">카드·IC·QR</span></div><div class="tx">表参道 <span class="jp">(오모테산도 = 앞 참배길)</span> 2층 창가석 · 09:00~18:00 · 대안 サラスヴァティ <span class="jp">(사라스바티)</span>: 카드 불가·IC·QR</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E7%8F%88%E7%90%B2">☕ 宮島珈琲(미야지마 코-히 = 미야지마 커피) 지도</a></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B5%E3%83%A9%E3%82%B9%E3%83%B4%E3%82%A1%E3%83%86%E3%82%A3+%E5%AE%AE%E5%B3%B6">☕ サラスヴァティ(사라스바티) 지도</a></div></li><li data-sid="d2_shrine"><button type="button" class="plk" data-plan="plan_chk_d2_shrine" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="12:50">12:50</span><div class="ti">厳島神社 <span class="jp">(이쓰쿠시마 진자 = 이쓰쿠시마 신사)</span><span class="paytag cash">입장 <span class="pr">300엔</span></span></div><div class="tx">수위 130~150cm — 물이 차오르는 중(만조 15:59) · 14:00까지 보고 기선으로</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E5%AE%AE%E5%B3%B6">📍 厳島神社(이쓰쿠시마 진자 = 이쓰쿠시마 신사) 지도</a></div></li><li data-sid="d2_return"><button type="button" class="plk" data-plan="plan_chk_d2_return" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="13:43">13:43</span><div class="ti">기선 → 広電宮島口 <span class="jp">(히로덴 미야지마구치 = 히로덴 미야지마 입구)</span> → 2호선 전차 → 原爆ドーム前 <span class="jp">(겐바쿠 도무 마에 = 원폭돔 앞)</span><span class="paytag card">패스</span></div><div class="tx">페리 10분 + 전차 51분(히로시마역까지 66분) · 패스라 추가요금 없음 — 출발·도착 시각은 🕒 시간표</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85">📍 宮島口(미야지마구치 = 미야지마 입구) · 広電宮島口(히로덴 미야지마구치) 승강장 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_return_tram">🕒 시간표</button></div></li><li data-sid="d2_arrive"><button type="button" class="plk" data-plan="plan_chk_d2_arrive" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="14:51">14:51</span><div class="ti">原爆ドーム前 <span class="jp">(겐바쿠 도무 마에 = 원폭돔 앞)</span> 도착 <span class="jp">(전차 또는 JR+전차)</span></div><div class="tx">紙屋町 <span class="jp">(가미야초 = 종이 가게 거리)</span> 하차도 같은 구역 · 4인 도보 이동</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6">📍 原爆ドーム前(겐바쿠 도무 마에 = 원폭돔 앞) 지도</a></div></li><li data-sid="d2_lunch"><button type="button" class="plk" data-plan="plan_chk_d2_lunch" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="15:00">15:00</span><div class="ti">오코노미야키 · 長田屋 <span class="jp">(나가타야)</span><span class="paytag cash">현금·카드</span></div><div class="tx">11:00~20:00 연속영업 · 워크인 · 4명은 나눠 앉을 수 있음 · もみじ亭 <span class="jp">(모미지테이 = 단풍정)</span>은 16~17시 브레이크</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%95%B7%E7%94%B0%E5%B1%8B+%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA">📍 長田屋(나가타야) 오코노미야키 지도</a></div></li><li data-sid="d2_museum"><button type="button" class="plk" data-plan="plan_chk_d2_museum" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="16:20">16:20</span><div class="ti">平和記念資料館 <span class="jp">(헤이와키넨시료칸 = 평화기념자료관)</span><span class="paytag mix"><span class="pr">200엔</span> · 16:30 매표 마감</span></div><div class="tx">12월 16:30 이후는 현장 발권 마감(WEB 예약만) — <b>16:30 전 매표 필수</b> · 입장은 17:30까지 · 카드·현금 · <b>니노마루(16:00 입장 마감)를 보려면 점심을 15:40에 끝내고 성 외관부터</b></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8">📍 平和記念資料館(헤이와키넨시료칸 = 평화기념자료관) 지도</a></div></li><li data-sid="d2_dome"><button type="button" class="plk" data-plan="plan_chk_d2_dome" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="17:25">17:25</span><div class="ti">原爆ドーム · 平和記念公園 <span class="paytag card">무료</span></div><div class="tx">資料館에서 이어서 도보 3분 · 공원 산책 무료</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6">📍 原爆ドーム(겐바쿠 도무 = 원폭 돔) · 平和記念公園(헤이와키넨 코-엔 = 평화공원) 지도</a></div></li><li data-sid="d2_shopping"><button type="button" class="plk" data-plan="plan_chk_d2_shopping" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="18:00">18:00</span><div class="ti">本通 <span class="jp">(혼도리 = 본통)</span>·ekie 쇼핑<span class="paytag card">카드·면세</span></div><div class="tx">전차 <span class="pr">240엔</span> 12분 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> · ekie 2F おみやげ館 <span class="jp">(오미야게칸 = 기념품관)</span>에서 선물·면세를 한 번에(세전 <span class="pr">5,000엔</span>+)</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E6%9C%AC%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97">📍 本通(혼도리 = 본통) 상점가 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_shopping">🕒 시간표</button></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85+ekie">📍 ekie(에키에 = 역 빌딩) 지도</a></div></li><li data-sid="d2_hotel"><button type="button" class="plk" data-plan="plan_chk_d2_hotel" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="20:00">20:00</span><div class="ti">숙소 들러 짐 정리</div><div class="tx">네스트 호텔(역 남구 도보 4분) · 상온 선물은 캐리어에 넣고 문치로</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=NEST+HOTEL+HIROSHIMA+EKIMAE+3-11+Kojinmachi+Minami-ku">📍 네스트 호텔(숙소) 지도</a></div></li><li data-sid="d2_dinner"><button type="button" class="plk" data-plan="plan_chk_d2_dinner" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="20:40">20:40</span><div class="ti">焼肉むんち <span class="jp">(야키니쿠 문치)</span><span class="it-tag ok">확정</span><span class="paytag card">VISA·Master OK</span></div><div class="tx"><b>20:30까지 도착</b>(20:40 예약 · 10분 전) · 4명 · 2H 무제한 음료 코스 1인 <span class="pr">6,500엔</span>(총 <span class="pr">26,000엔</span>) · 취소 마감 12/17 17:00</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E3%82%80%E3%82%93%E3%81%A1+%E5%BA%83%E5%B3%B6">📍 焼肉むんち(야키니쿠 문치 = 고기구이 문치) 지도 열기</a></div></li></ul>
+              <ul class="tl" data-combo="view_jr" hidden><li data-sid="d2_depart"><button type="button" class="plk" data-plan="plan_chk_d2_depart" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="08:55">08:55</span><div class="ti">네스트 호텔 출발 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> 2호선<span class="paytag card">패스 <span class="pr">1,000엔</span></span></div><div class="tx">도보 4분 · 2호선 승강장 · 宮島線 <span class="jp">(미야지마선)</span> 직통 · MOBIRY 24시간 패스 — 첫 탑승 <b>Activate</b> 후 24시간</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85">📍 広島駅(히로시마에키 = 히로시마역) 전차 2호선 지도</a></div></li><li data-sid="d2_tram"><button type="button" class="plk" data-plan="plan_chk_d2_tram" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="09:04">09:04</span><div class="ti">広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> → 広電宮島口 <span class="jp">(히로덴 미야지마구치 = 히로덴 미야지마 입구)</span></div><div class="tx">실제 전차 72분 · 차내에서 패스 화면 제시(스크린샷 탑승 불가) → <b><span data-arr="d2_tram">10:16</span> 도착</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85">📍 広電宮島口(히로덴 미야지마구치 = 히로덴 미야지마 입구) 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_tram">🕒 시간표</button></div></li><li data-sid="d2_ferry"><button type="button" class="plk" data-plan="plan_chk_d2_ferry" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="10:35">10:35</span><div class="ti">宮島松大汽船 <span class="jp">(미야지마 마쓰다이 기선)</span> → 미야지마<span class="paytag card">패스 포함</span></div><div class="tx">전차역 바로 앞 선착장 · 10분 항해 · JR 페리보다 한산 · 宮島訪問税 <span class="jp">(미야지마 호몬제이 = 방문세)</span> <span class="pr">100엔</span>도 패스에 포함 → <b><span data-arr="d2_ferry">10:45</span> 도착</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E6%9D%BE%E5%A4%A7%E6%B1%BD%E8%88%B9+%E5%AE%AE%E5%B3%B6%E5%8F%A3%E6%A1%9F%E6%A9%8B">📍 宮島松大汽船(미야지마 마쓰다이 기선 = 미야지마 마쓰다이 배) 선착장 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_ferry">🕒 시간표</button></div></li><li data-sid="d2_ropeway"><button type="button" class="plk" data-plan="plan_chk_d2_ropeway" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:10">11:10</span><div class="ti">宮島ロープウエー 紅葉谷駅 <span class="jp">(모미지다니 = 단풍골)</span><span class="paytag card">왕복 <span class="pr">2,000엔</span> · 카드·IC·PayPay</span></div><div class="tx">宮島桟橋 <span class="jp">(미야지마 산바시 = 미야지마 부두)</span> 건너편에서 도보 18~20분 · <b>무료 셔틀 11:10 → 11:13</b> — <b>10:45 도착하면 11:10 셔틀을 기다리지 말고 바로 걸어가면 11:05쯤</b>(18~20분) 먼저 도착<br>紅葉谷線(8인승·1분 간격) → 榾木駅 <span class="jp">(호타기 = 그루터기)</span> 환승</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC+%E7%B4%85%E8%91%89%E8%B0%B7%E9%A7%85">📍 宮島ロープウエー 紅葉谷駅(모미지다니 = 단풍골) 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_ropeway">🕒 시간표</button></div></li><li data-sid="d2_view"><button type="button" class="plk" data-plan="plan_chk_d2_view" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:30">11:30</span><div class="ti">獅子岩駅 전망대 <span class="jp">(시시이와 = 사자바위)</span></div><div class="tx">瀬戸内海 <span class="jp">(세토나이카이 = 세토 내해)</span>·大鳥居 조망 · 전망대까지 도보 5분 · 남는 시간 섬 산책 → <b>12:20 하산</b></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%8B%AE%E5%AD%90%E5%B2%A9%E9%A7%85+%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4">📍 獅子岩駅(시시이와 = 사자바위) 전망대 지도</a></div></li><li data-sid="d2_cafe"><button type="button" class="plk" data-plan="plan_chk_d2_cafe" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="12:30">12:30</span><div class="ti">미야지마 카페 · 宮島珈琲 <span class="jp">(미야지마 커피)</span><span class="paytag card">카드·IC·QR</span></div><div class="tx">表参道 <span class="jp">(오모테산도 = 앞 참배길)</span> 2층 창가석 · 09:00~18:00 · 대안 サラスヴァティ <span class="jp">(사라스바티)</span>: 카드 불가·IC·QR</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E7%8F%88%E7%90%B2">☕ 宮島珈琲(미야지마 코-히 = 미야지마 커피) 지도</a></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B5%E3%83%A9%E3%82%B9%E3%83%B4%E3%82%A1%E3%83%86%E3%82%A3+%E5%AE%AE%E5%B3%B6">☕ サラスヴァティ(사라스바티) 지도</a></div></li><li data-sid="d2_shrine"><button type="button" class="plk" data-plan="plan_chk_d2_shrine" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="12:50">12:50</span><div class="ti">厳島神社 <span class="jp">(이쓰쿠시마 진자 = 이쓰쿠시마 신사)</span><span class="paytag cash">입장 <span class="pr">300엔</span></span></div><div class="tx">수위 130~150cm — 물이 차오르는 중(만조 15:59) · 14:00까지 보고 기선으로</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E5%AE%AE%E5%B3%B6">📍 厳島神社(이쓰쿠시마 진자 = 이쓰쿠시마 신사) 지도</a></div></li><li data-sid="d2_return"><button type="button" class="plk" data-plan="plan_chk_d2_return" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="14:14">14:14</span><div class="ti">기선 → JR 宮島口 <span class="jp">(미야지마구치 = 미야지마 입구)</span> → 西広島 <span class="jp">(니시히로시마 = 서쪽 히로시마)</span> 환승<span class="paytag mix">JR <span class="pr">330엔</span> · IC/현금</span></div><div class="tx">페리 10분 + JR 19분 + 전차 15분(패스) = 환승 포함 약 45분 · 전차 직통보다 <b>20~25분 단축</b> — 시각은 🕒 시간표</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85">📍 宮島口(미야지마구치 = 미야지마 입구) · 広電宮島口(히로덴 미야지마구치) 승강장 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_return_jr">🕒 시간표</button></div></li><li data-sid="d2_arrive"><button type="button" class="plk" data-plan="plan_chk_d2_arrive" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="15:04">15:04</span><div class="ti">原爆ドーム前 <span class="jp">(겐바쿠 도무 마에 = 원폭돔 앞)</span> 도착 <span class="jp">(전차 또는 JR+전차)</span></div><div class="tx">紙屋町 <span class="jp">(가미야초 = 종이 가게 거리)</span> 하차도 같은 구역 · 4인 도보 이동</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6">📍 原爆ドーム前(겐바쿠 도무 마에 = 원폭돔 앞) 지도</a></div></li><li data-sid="d2_lunch"><button type="button" class="plk" data-plan="plan_chk_d2_lunch" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="15:15">15:15</span><div class="ti">오코노미야키 · 長田屋 <span class="jp">(나가타야)</span><span class="paytag cash">현금·카드</span></div><div class="tx">11:00~20:00 연속영업 · 워크인 · 4명은 나눠 앉을 수 있음 · もみじ亭 <span class="jp">(모미지테이 = 단풍정)</span>은 16~17시 브레이크</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%95%B7%E7%94%B0%E5%B1%8B+%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA">📍 長田屋(나가타야) 오코노미야키 지도</a></div></li><li data-sid="d2_museum"><button type="button" class="plk" data-plan="plan_chk_d2_museum" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="16:15">16:15</span><div class="ti">平和記念資料館 <span class="jp">(헤이와키넨시료칸 = 평화기념자료관)</span><span class="paytag mix"><span class="pr">200엔</span> · 16:30 매표 마감</span></div><div class="tx">12월 16:30 이후는 현장 발권 마감(WEB 예약만) — <b>16:30 전 매표 필수</b> · 입장은 17:30까지 · 카드·현금</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8">📍 平和記念資料館(헤이와키넨시료칸 = 평화기념자료관) 지도</a></div></li><li data-sid="d2_dome"><button type="button" class="plk" data-plan="plan_chk_d2_dome" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="17:25">17:25</span><div class="ti">原爆ドーム · 平和記念公園 <span class="paytag card">무료</span></div><div class="tx">資料館에서 이어서 도보 3분 · 공원 산책 무료</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6">📍 原爆ドーム(겐바쿠 도무 = 원폭 돔) · 平和記念公園(헤이와키넨 코-엔 = 평화공원) 지도</a></div></li><li data-sid="d2_castle"><button type="button" class="plk" data-plan="plan_chk_d2_castle" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="18:00">18:00</span><div class="ti">広島城 <span class="jp">(히로시마조 = 히로시마성)</span> 외관<span class="paytag card">무료</span></div><div class="tx">천수각은 2026-03 폐관 · 二の丸 <span class="jp">(니노마루 = 둘째 성곽)</span> 16:00 입장 마감이라 외관·해자만</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E5%9F%8E">📍 広島城(히로시마조 = 히로시마성) 지도</a></div></li><li data-sid="d2_shopping"><button type="button" class="plk" data-plan="plan_chk_d2_shopping" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="18:20">18:20</span><div class="ti">本通 <span class="jp">(혼도리 = 본통)</span>·ekie 쇼핑<span class="paytag card">카드·면세</span></div><div class="tx">전차 <span class="pr">240엔</span> 12분 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> · ekie 2F おみやげ館 <span class="jp">(오미야게칸 = 기념품관)</span>에서 선물·면세를 한 번에(세전 <span class="pr">5,000엔</span>+)</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E6%9C%AC%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97">📍 本通(혼도리 = 본통) 상점가 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d2_shopping">🕒 시간표</button></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85+ekie">📍 ekie(에키에 = 역 빌딩) 지도</a></div></li><li data-sid="d2_hotel"><button type="button" class="plk" data-plan="plan_chk_d2_hotel" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="20:00">20:00</span><div class="ti">숙소 들러 짐 정리</div><div class="tx">네스트 호텔(역 남구 도보 4분) · 상온 선물은 캐리어에 넣고 문치로</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=NEST+HOTEL+HIROSHIMA+EKIMAE+3-11+Kojinmachi+Minami-ku">📍 네스트 호텔(숙소) 지도</a></div></li><li data-sid="d2_dinner"><button type="button" class="plk" data-plan="plan_chk_d2_dinner" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="20:40">20:40</span><div class="ti">焼肉むんち <span class="jp">(야키니쿠 문치)</span><span class="it-tag ok">확정</span><span class="paytag card">VISA·Master OK</span></div><div class="tx"><b>20:30까지 도착</b>(20:40 예약 · 10분 전) · 4명 · 2H 무제한 음료 코스 1인 <span class="pr">6,500엔</span>(총 <span class="pr">26,000엔</span>) · 취소 마감 12/17 17:00</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E3%82%80%E3%82%93%E3%81%A1+%E5%BA%83%E5%B3%B6">📍 焼肉むんち(야키니쿠 문치 = 고기구이 문치) 지도 열기</a></div></li></ul>
+            </div>
           </div>
         </details>
 
@@ -1173,7 +1179,10 @@
               <div class="d2row"><span class="d2lb">공항 순서</span><button type="button" class="d2b" data-d3="A" aria-pressed="true">🍽️ A안 · 점심 먼저<small>기본 · 12:10 도착 · 12:35 점심</small></button><button type="button" class="d2b" data-d3="B" aria-pressed="false">🧳 B안 · 체크인 먼저<small>12:40 리무진 · 14:15 체크인</small></button></div>
               <p class="d2note" id="d3note"></p>
             </div>
-            <ul class="tl" id="day3tl"></ul>
+            <div class="tlwrap" id="day3tl">
+              <ul class="tl" data-plan="A"><li data-sid="d3_01"><button type="button" class="plk" data-plan="plan_chk_d3_01" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="~10:40">~10:40</span><div class="ti">ekie 2F おみやげ館 <span class="jp">(오미야게칸 = 기념품관)</span> 마무리 쇼핑<span class="paytag card">카드·면세</span></div><div class="tx">짐은 프런트 보관 · <b>08:00 개점 → 10:40 마감</b> · 포켓몬센터 ekie 2F · 남은 선물·면세 영수증 정리</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85+ekie">📍 ekie(에키에 = 역 빌딩) 2F おみやげ館(오미야게칸 = 기념품관) 지도</a></div></li><li data-sid="d3_02"><button type="button" class="plk" data-plan="plan_chk_d3_02" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:00">11:00</span><div class="ti">체크아웃 · 호텔 출발</div><div class="tx">도보 4분 + 역 통과 4분 + 여유 → 11:10 <b>新幹線口 5번 홈</b> · 캐리어는 프런트에서 찾아서</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=NEST+HOTEL+HIROSHIMA+EKIMAE+3-11+Kojinmachi+Minami-ku">📍 네스트 호텔(숙소) 지도</a></div></li><li data-sid="d3_03"><button type="button" class="plk" data-plan="plan_chk_d3_03" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="11:20">11:20</span><div class="ti">리무진 (신칸센구치 5번 홈)<span class="paytag card">현금·카드 6종</span></div><div class="tx"><span class="pr">1,500엔</span> · 45~50분 · <b><span data-arr="d3_limo">12:10</span> 공항 도착</b> · 신칸센구치 발매기 카드 6종(Mastercard OK), <b>차내 터치는 Mastercard 불가</b> · 만석이면 다음 편</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85%E6%96%B0%E5%B9%B9%E7%B7%9A%E5%8F%A3">🚌 히로시마역 新幹線口(신칸센구치 = 신칸센 출구) · 리무진 5번 홈 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d3_limo">🕒 시간표</button></div></li><li data-sid="d3_04"><button type="button" class="plk" data-plan="plan_chk_d3_04" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="12:20">12:20</span><div class="ti">2F 免税手続端末 <span class="jp">(멘제이 테츠즈키 단마쓰 = 면세 수속 단말기)</span> 텍스리펀</div><div class="tx"><b>2F 국제선 출발 로비(체크인 카운터 앞) 키오스크 2대</b> · 여권 + <b>면세품 스캔</b> · <b>수하물 위탁 전에 먼저</b> · 2026-11-01 개정으로 <b>공항 현금 환급 불가</b>(카드·계좌 환급) · 같은 날·같은 매장 세전 5,000엔 이상</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF">📍 히로시마공항(広島空港 히로시마쿠-코-) 2F 국제선 출발 로비 지도</a></div><div class="mapsrow"><a class="btn maps sm" href="https://www.hij.airport.jp/terminal/index_2f.html">🗺️ 히로시마공항 2F 플로어맵(공식 · 国際線 免税売店 19번)</a></div></li><li data-sid="d3_05"><button type="button" class="plk" data-plan="plan_chk_d3_05" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="12:35">12:35</span><div class="ti">3F ロイヤルホスト <span class="jp">(로이야루 호스토 = 로얄 호스트)</span> 점심<span class="paytag card">VISA·Master·IC·QR</span></div><div class="tx">12:35~14:05 · <b>06:30~20:00 (L.O. 19:30)</b> · たちまち横丁(타치마치 요코초 = 즉석 골목) 구역 · 워크인 · 공항점 전용 그랜드 메뉴 · <b>14:05에 끝내고 14:15 체크인</b></div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%9B%E3%82%B9%E3%83%88+%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF%E5%BA%97">📍 ロイヤルホスト 広島空港店(로이야루 호스토 = 로얄 호스트) 3F 지도</a><a class="btn maps sm" href="https://www.royalhost.jp/menu/images/261126_rcs_grand_breakfast_airport.pdf">📋 공식 메뉴판 PDF</a></div></li><li data-sid="d3_06"><button type="button" class="plk" data-plan="plan_chk_d3_06" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="14:15">14:15</span><div class="ti">2F 제주항공 7C1618 체크인 · 수하물 위탁</div><div class="tx">마감 <b>15:15</b>(출발 60분 전) · 모바일 체크인 <b>14:45</b> 마감(출발 90분 전) · 위탁 15kg</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF">🛬 히로시마 공항 広島空港(히로시마쿠-코- = 히로시마 공항) 2F 체크인 카운터 지도</a></div></li><li data-sid="d3_07"><button type="button" class="plk" data-plan="plan_chk_d3_07" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="15:00">15:00</span><div class="ti">출국심사 · 2F 免税売店 <span class="jp">(멘제이바이텐 = 면세점)</span><span class="paytag card">카드·PayPay</span></div><div class="tx">15:00~15:35 · 사케 2병 + 위스키 1병 = 2.14L(<b>위스키 1병은 일행 몫</b>) · <b>15:40 탑승구</b></div><div class="mapsrow"><a class="btn maps sm" href="https://maps.google.com/?q=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF%202F%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%20%E5%85%8D%E7%A8%8E%E5%A3%B2%E5%BA%97">🛫 히로시마공항 2F 免税売店(멘제이바이텐 = 면세점) 지도</a></div></li><li data-sid="d3_08"><button type="button" class="plk" data-plan="plan_chk_d3_08" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="16:15">16:15</span><div class="ti">7C1618 히로시마 출발</div><div class="tx">18:05 인천 도착 · 7C1618</div></li></ul>
+              <ul class="tl" data-plan="B" hidden><li data-sid="d3_01"><button type="button" class="plk" data-plan="plan_chk_d3_01" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="~10:40">~10:40</span><div class="ti">오전 쇼핑 · 카페 (짐은 프런트 보관)</div><div class="tx">체크아웃 11:00 뒤에도 <b>짐은 프런트</b> · ekie おみやげ館 08:00~ · 늦게 공항으로 가는 안</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85+ekie">📍 ekie(에키에 = 역 빌딩) 2F おみやげ館(오미야게칸 = 기념품관) 지도</a></div></li><li data-sid="d3_02"><button type="button" class="plk" data-plan="plan_chk_d3_02" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="12:10">12:10</span><div class="ti">호텔 복귀 · 출발</div><div class="tx">짐 찾고 도보 4분 + 역 통과 4분 → 12:25 <b>新幹線口 5번 홈</b></div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=NEST+HOTEL+HIROSHIMA+EKIMAE+3-11+Kojinmachi+Minami-ku">📍 네스트 호텔(숙소) 지도</a></div></li><li data-sid="d3_03"><button type="button" class="plk" data-plan="plan_chk_d3_03" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="12:40">12:40</span><div class="ti">리무진 (신칸센구치 5번 홈)<span class="paytag card">현금·카드 6종</span></div><div class="tx"><span class="pr">1,500엔</span> · 45~50분 · <b><span data-arr="d3_limo">12:10</span> 공항 도착</b> · 신칸센구치 발매기 카드 6종(Mastercard OK), <b>차내 터치는 Mastercard 불가</b> · 만석이면 다음 편</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E9%A7%85%E6%96%B0%E5%B9%B9%E7%B7%9A%E5%8F%A3">🚌 히로시마역 新幹線口(신칸센구치 = 신칸센 출구) · 리무진 5번 홈 지도</a><button type="button" class="btn maps sm ttbtn" data-open-tt="d3_limo">🕒 시간표</button></div></li><li data-sid="d3_04"><button type="button" class="plk" data-plan="plan_chk_d3_04" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="13:35">13:35</span><div class="ti">2F 免税手続端末 <span class="jp">(멘제이 테츠즈키 단마쓰 = 면세 수속 단말기)</span> 텍스리펀</div><div class="tx"><b>2F 국제선 출발 로비(체크인 카운터 앞) 키오스크 2대</b> · 여권 + <b>면세품 스캔</b> · <b>수하물 위탁 전에 먼저</b> · 2026-11-01 개정으로 <b>공항 현금 환급 불가</b>(카드·계좌 환급) · 같은 날·같은 매장 세전 5,000엔 이상</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF">📍 히로시마공항(広島空港 히로시마쿠-코-) 2F 국제선 출발 로비 지도</a></div><div class="mapsrow"><a class="btn maps sm" href="https://www.hij.airport.jp/terminal/index_2f.html">🗺️ 히로시마공항 2F 플로어맵(공식 · 国際線 免税売店 19번)</a></div></li><li data-sid="d3_06"><button type="button" class="plk" data-plan="plan_chk_d3_06" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="14:15">14:15</span><div class="ti">2F 제주항공 7C1618 체크인 · 수하물 위탁</div><div class="tx">마감 <b>15:15</b>(출발 60분 전) · 모바일 체크인 <b>14:45</b> 마감(출발 90분 전) · 위탁 15kg · 14:15 접수라 점심은 14:35부터</div><div class="mapsrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF">🛬 히로시마 공항 広島空港(히로시마쿠-코- = 히로시마 공항) 2F 체크인 카운터 지도</a></div></li><li data-sid="d3_05"><button type="button" class="plk" data-plan="plan_chk_d3_05" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="14:35">14:35</span><div class="ti">3F ロイヤルホスト <span class="jp">(로이야루 호스토 = 로얄 호스트)</span> 점심<span class="paytag card">VISA·Master·IC·QR</span></div><div class="tx">14:35~15:10 · <b>06:30~20:00 (L.O. 19:30)</b> · たちまち横丁(타치마치 요코초 = 즉석 골목) 구역 · 워크인 · <b>15:15 출국심사</b>로</div><div class="mapsrow ttrow"><a class="btn maps sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%9B%E3%82%B9%E3%83%88+%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF%E5%BA%97">📍 ロイヤルホスト 広島空港店(로이야루 호스토 = 로얄 호스트) 3F 지도</a><a class="btn maps sm" href="https://www.royalhost.jp/menu/images/261126_rcs_grand_breakfast_airport.pdf">📋 공식 메뉴판 PDF</a></div></li><li data-sid="d3_07"><button type="button" class="plk" data-plan="plan_chk_d3_07" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="15:15">15:15</span><div class="ti">출국심사 · 2F 免税売店 <span class="jp">(멘제이바이텐 = 면세점)</span><span class="paytag card">카드·PayPay</span></div><div class="tx">15:15~15:35 · 면세점 20분 · <b>15:40 탑승구</b> — 늦게 도착하면 이 안</div><div class="mapsrow"><a class="btn maps sm" href="https://maps.google.com/?q=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF%202F%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%20%E5%85%8D%E7%A8%8E%E5%A3%B2%E5%BA%97">🛫 히로시마공항 2F 免税売店(멘제이바이텐 = 면세점) 지도</a></div></li><li data-sid="d3_08"><button type="button" class="plk" data-plan="plan_chk_d3_08" aria-pressed="false" aria-label="완료 표시">✓</button><span class="tm" data-tmbase="16:15">16:15</span><div class="ti">7C1618 히로시마 출발</div><div class="tx">18:05 인천 도착 · 7C1618</div></li></ul>
+            </div>
             <div class="maps2" style="margin-top:10px">
               <a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF">📍 히로시마공항 2F 국제선 출발 로비 · 텍스리펀 단말기 지도</a>
               <a class="btn maps" href="https://www.hij.airport.jp/terminal/index_2f.html">🗺️ 히로시마공항 2F 플로어맵(공식)</a>
@@ -3852,8 +3861,8 @@ var SHOP = {"stores":[{"kind":"돈키호테","ko":"돈키호테 핫초보리 니
     window.planRefresh = function(){
       var days = document.querySelectorAll("#tab-plan details[data-pgrp^='day']");
       Array.prototype.forEach.call(days, function(d){
-        var items = d.querySelectorAll(".tl > li");
-        var done = d.querySelectorAll(".tl > li.done").length;
+        var items = d.querySelectorAll(".tl:not([hidden]) > li");
+        var done = d.querySelectorAll(".tl:not([hidden]) > li.done").length;
         var lab = d.querySelector(".acc-n");
         if (lab) { lab.textContent = done + "/" + items.length; }
       });
@@ -3878,10 +3887,10 @@ var SHOP = {"stores":[{"kind":"돈키호테","ko":"돈키호테 핫초보리 니
     window.planPaintAll();
   })();
 
-  /* DAY2-JS-BEGIN : 로프웨이(미센/전망대) × 시내 복귀(전차/JR) */
+  /* DAY2-JS-BEGIN : 로프웨이(미센/전망대) × 시내 복귀(전차/JR) — 정적 타임라인 조합 표시 전환 */
   (function(){
-    var tl = document.getElementById("day2tl");
-    if (!tl) { return; }
+    var wrap = document.getElementById("day2tl");
+    if (!wrap) { return; }
     var note = document.getElementById("d2note");
     var KEY = "d2combo";
     var st = { peak: "peak", route: "tram" };
@@ -3890,206 +3899,27 @@ var SHOP = {"stores":[{"kind":"돈키호테","ko":"돈키호테 핫초보리 니
       if (v[0] === "peak" || v[0] === "view") { st.peak = v[0]; }
       if (v[1] === "tram" || v[1] === "jr") { st.route = v[1]; }
     } catch(e){}
-
-    var MAP = {
-      d2_depart: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E9%A7%85", label: "📍 広島駅(히로시마에키 = 히로시마역) 전차 2호선 지도"}],
-      d2_tram: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85", label: "📍 広電宮島口(히로덴 미야지마구치 = 히로덴 미야지마 입구) 지도"}],
-      d2_ferry: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E6%9D%BE%E5%A4%A7%E6%B1%BD%E8%88%B9+%E5%AE%AE%E5%B3%B6%E5%8F%A3%E6%A1%9F%E6%A9%8B", label: "📍 宮島松大汽船(미야지마 마쓰다이 기선 = 미야지마 마쓰다이 배) 선착장 지도"}],
-      d2_ropeway: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC+%E7%B4%85%E8%91%89%E8%B0%B7%E9%A7%85", label: "📍 宮島ロープウエー 紅葉谷駅(모미지다니 = 단풍골) 지도"}],
-      d2_peak: [{href: "https://www.google.com/maps/search/?api=1&query=%E7%8B%AE%E5%AD%90%E5%B2%A9%E9%A7%85+%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4", label: "📍 獅子岩駅(시시이와 = 사자바위) 로프웨이 산 위 역 지도"}],
-      d2_view: [{href: "https://www.google.com/maps/search/?api=1&query=%E7%8B%AE%E5%AD%90%E5%B2%A9%E9%A7%85+%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4", label: "📍 獅子岩駅(시시이와 = 사자바위) 전망대 지도"}],
-      d2_cafe: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E7%8F%88%E7%90%B2", label: "☕ 宮島珈琲(미야지마 코-히 = 미야지마 커피) 지도"}, {href: "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%A9%E3%82%B9%E3%83%B4%E3%82%A1%E3%83%86%E3%82%A3+%E5%AE%AE%E5%B3%B6", label: "☕ サラスヴァティ(사라스바티) 지도"}],
-      d2_shrine: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E5%AE%AE%E5%B3%B6", label: "📍 厳島神社(이쓰쿠시마 진자 = 이쓰쿠시마 신사) 지도"}],
-      d2_return: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85", label: "📍 宮島口(미야지마구치 = 미야지마 입구) · 広電宮島口(히로덴 미야지마구치) 승강장 지도"}],
-      d2_arrive: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6", label: "📍 原爆ドーム前(겐바쿠 도무 마에 = 원폭돔 앞) 지도"}],
-      d2_lunch: [{href: "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E7%94%B0%E5%B1%8B+%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA", label: "📍 長田屋(나가타야) 오코노미야키 지도"}],
-      d2_dome: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+%E5%BA%83%E5%B3%B6", label: "📍 原爆ドーム(겐바쿠 도무 = 원폭 돔) · 平和記念公園(헤이와키넨 코-엔 = 평화공원) 지도"}],
-      d2_museum: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8", label: "📍 平和記念資料館(헤이와키넨시료칸 = 평화기념자료관) 지도"}],
-      d2_castle: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E5%9F%8E", label: "📍 広島城(히로시마조 = 히로시마성) 지도"}],
-      d2_shopping: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E6%9C%AC%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97", label: "📍 本通(혼도리 = 본통) 상점가 지도"}, {href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E9%A7%85+ekie", label: "📍 ekie(에키에 = 역 빌딩) 지도"}],
-      d2_hotel: [{href: "https://www.google.com/maps/search/?api=1&query=NEST+HOTEL+HIROSHIMA+EKIMAE+3-11+Kojinmachi+Minami-ku", label: "📍 네스트 호텔(숙소) 지도"}],
-    };
-    /* 🕒 시간표 버튼 (이 구간에 시간표 팝업이 있는 항목만) */
-    var TTSET = { d2_tram: 1, d2_ferry: 1, d2_ropeway: 1, d2_return: 1, d2_shopping: 1 };
-    function ttBtn(sid){
-      if (!TTSET[sid]) { return ""; }
-      /* 복귀 구간은 현장 선택(전차/JR)에 맞는 시간표를 연다 */
-      var key = (sid === "d2_return") ? ("d2_return_" + st.route) : sid;
-      return '<button type="button" class="btn maps sm ttbtn" data-open-tt="' + key + '">🕒 시간표</button>';
-    }
-    function mapHtml(sid, maps){
-      var list = maps || MAP[sid];
-      var tb = ttBtn(sid);
-      if (!list) {
-        return tb ? '<div class="mapsrow ttrow">' + tb + '</div>' : "";
-      }
-      if (list.href) { list = [list]; }
-      var h = "";
-      for (var i = 0; i < list.length; i++) {
-        var extra = (i === 0) ? tb : "";
-        h += '<div class="mapsrow' + ((i === 0 && tb) ? " ttrow" : "") + '"><a class="btn maps sm" href="' + list[i].href + '">' + list[i].label + '</a>' + extra + '</div>';
-      }
-      return h;
-    }
-
-    function row(sid, tm, ti, tx, cls, maps){
-      return '<li' + (cls ? ' class="' + cls + '"' : '') + ' data-sid="' + sid + '">'
-        + '<button type="button" class="plk" data-plan="plan_chk_' + sid + '" aria-pressed="false" aria-label="완료 표시">\u2713</button>'
-        + '<span class="tm">' + tm + '</span>'
-        + '<div class="ti">' + ti + '</div>'
-        + '<div class="tx">' + tx + '</div>'
-        + mapHtml(sid, maps)
-        + '</li>';
-    }
-
-    function morning(){
-      return [
-        row("d2_depart", "08:55",
-          '네스트 호텔 출발 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> 2호선<span class="paytag card">패스 <span class="pr">1,000엔</span></span>',
-          '도보 4분 · 2호선 승강장 · 宮島線 <span class="jp">(미야지마선)</span> 직통 · MOBIRY 24시간 패스 — 첫 탑승 <b>Activate</b> 후 24시간'),
-        row("d2_tram", "09:04",
-          '広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> → 広電宮島口 <span class="jp">(히로덴 미야지마구치 = 히로덴 미야지마 입구)</span>',
-          '실제 전차 72분 · 차내에서 패스 화면 제시(스크린샷 탑승 불가) → <b><span data-arr="d2_tram">10:16</span> 도착</b>'),
-        row("d2_ferry", "10:35",
-          '宮島松大汽船 <span class="jp">(미야지마 마쓰다이 기선)</span> → 미야지마<span class="paytag card">패스 포함</span>',
-          '전차역 바로 앞 선착장 · 10분 항해 · JR 페리보다 한산 · 宮島訪問税 <span class="jp">(미야지마 호몬제이 = 방문세)</span> <span class="pr">100엔</span>도 패스에 포함 → <b><span data-arr="d2_ferry">10:45</span> 도착</b>')
-      ];
-    }
-
-    function island(peak){
-      var a = [
-        row("d2_ropeway", "11:10",
-          '宮島ロープウエー 紅葉谷駅 <span class="jp">(모미지다니 = 단풍골)</span><span class="paytag card">왕복 <span class="pr">2,000엔</span> · 카드·IC·PayPay</span>',
-          '宮島桟橋 <span class="jp">(미야지마 산바시 = 미야지마 부두)</span> 건너편에서 도보 18~20분 · <b>무료 셔틀 11:10 → 11:13</b> — <b>10:45 도착하면 11:10 셔틀을 기다리지 말고 바로 걸어가면 11:05쯤</b>(18~20분) 먼저 도착<br>紅葉谷線(8인승·1분 간격) → 榾木駅 <span class="jp">(호타기 = 그루터기)</span> 환승')
-      ];
-      if (peak === "peak") {
-        a.push(row("d2_peak", "11:30",
-          '弥山 정상 <span class="jp">(미센 = 미산, 표고 535m)</span> 왕복',
-          '獅子岩駅에서 도보 편도 30분 · 三鬼堂 <span class="jp">(산키도)</span>·霊火堂 <span class="jp">(레이카도)</span> 경유 · 정상 20분 → <b>12:50 로프웨이 하산 · 13:10 셔틀</b>'));
-        a.push(row("d2_cafe", "13:20",
-          '미야지마 카페 · 宮島珈琲 <span class="jp">(미야지마 커피)</span><span class="paytag card">카드·IC·QR</span>',
-          '表参道 <span class="jp">(오모테산도 = 앞 참배길)</span> 2층 창가석 · 09:00~18:00 · 대안 サラスヴァティ <span class="jp">(사라스바티)</span>: 카드 불가·IC·QR, 09:30~19:00'));
-        a.push(row("d2_shrine", "14:00",
-          '厳島神社 <span class="jp">(이쓰쿠시마 진자 = 이쓰쿠시마 신사)</span><span class="paytag cash">입장 <span class="pr">300엔</span></span>',
-          '<b>만조 15:59</b>(280cm) — 13~15시가 물 위 신사 · 간조 09:33(122cm)에는 大鳥居 <span class="jp">(오토리이 = 큰 도리이)</span>까지 걸어갈 수 없음'));
-      } else {
-        a.push(row("d2_view", "11:30",
-          '獅子岩駅 전망대 <span class="jp">(시시이와 = 사자바위)</span>',
-          '瀬戸内海 <span class="jp">(세토나이카이 = 세토 내해)</span>·大鳥居 조망 · 전망대까지 도보 5분 · 남는 시간 섬 산책 → <b>12:20 하산</b>'));
-        a.push(row("d2_cafe", "12:30",
-          '미야지마 카페 · 宮島珈琲 <span class="jp">(미야지마 커피)</span><span class="paytag card">카드·IC·QR</span>',
-          '表参道 <span class="jp">(오모테산도 = 앞 참배길)</span> 2층 창가석 · 09:00~18:00 · 대안 サラスヴァティ <span class="jp">(사라스바티)</span>: 카드 불가·IC·QR'));
-        a.push(row("d2_shrine", "12:50",
-          '厳島神社 <span class="jp">(이쓰쿠시마 진자 = 이쓰쿠시마 신사)</span><span class="paytag cash">입장 <span class="pr">300엔</span></span>',
-          '수위 130~150cm — 물이 차오르는 중(만조 15:59) · 14:00까지 보고 기선으로'));
-      }
-      return a;
-    }
-
-    function back(route){
-      /* 타임라인의 tm = 宮島口 기선 출발(l). 14:00 전차는 13:43, 14:34 JR은 14:14 기선 */
-      var tm = (st.peak === "peak") ? "15:00" : (route === "jr" ? "14:14" : "13:43");
-      if (route === "jr") {
-        return [row("d2_return", tm,
-          '기선 → JR 宮島口 <span class="jp">(미야지마구치 = 미야지마 입구)</span> → 西広島 <span class="jp">(니시히로시마 = 서쪽 히로시마)</span> 환승<span class="paytag mix">JR <span class="pr">330엔</span> · IC/현금</span>',
-          '페리 10분 + JR 19분 + 전차 15분(패스) = 환승 포함 약 45분 · 전차 직통보다 <b>20~25분 단축</b> — 시각은 🕒 시간표')];
-      }
-      return [row("d2_return", tm,
-        '기선 → 広電宮島口 <span class="jp">(히로덴 미야지마구치 = 히로덴 미야지마 입구)</span> → 2호선 전차 → 原爆ドーム前 <span class="jp">(겐바쿠 도무 마에 = 원폭돔 앞)</span><span class="paytag card">패스</span>',
-        '페리 10분 + 전차 51분(히로시마역까지 66분) · 패스라 추가요금 없음 — 출발·도착 시각은 🕒 시간표')];
-    }
-
-    function lunch(tm, extra){
-      return row("d2_lunch", tm,
-        '오코노미야키 · 長田屋 <span class="jp">(나가타야)</span><span class="paytag cash">현금·카드</span>',
-        '11:00~20:00 연속영업 · 워크인 · 4명은 나눠 앉을 수 있음 · もみじ亭 <span class="jp">(모미지테이 = 단풍정)</span>은 16~17시 브레이크' + (extra || ''));
-    }
-    function dome(tm, tx){
-      return row("d2_dome", tm,
-        '原爆ドーム · 平和記念公園 <span class="paytag card">무료</span>',
-        tx);
-    }
-    function museum(tm, tx){
-      return row("d2_museum", tm,
-        '平和記念資料館 <span class="jp">(헤이와키넨시료칸 = 평화기념자료관)</span><span class="paytag mix"><span class="pr">200엔</span> · 16:30 매표 마감</span>',
-        tx || '12월 16:30 이후는 현장 발권 마감(WEB 예약만) — <b>16:30 전 매표 필수</b> · 입장은 17:30까지 · 카드·현금');
-    }
-    function castle(tm, inner){
-      return row("d2_castle", tm,
-        '広島城 <span class="jp">(히로시마조 = 히로시마성)</span> 외관<span class="paytag card">무료</span>',
-        inner || '천수각은 2026-03 폐관 · 二の丸 <span class="jp">(니노마루 = 둘째 성곽)</span> 16:00 입장 마감이라 외관·해자만');
-    }
-    function shop(tm){
-      return row("d2_shopping", tm,
-        '本通 <span class="jp">(혼도리 = 본통)</span>·ekie 쇼핑<span class="paytag card">카드·면세</span>',
-        '전차 <span class="pr">240엔</span> 12분 → 広島駅 <span class="jp">(히로시마에키 = 히로시마역)</span> · ekie 2F おみやげ館 <span class="jp">(오미야게칸 = 기념품관)</span>에서 선물·면세를 한 번에(세전 <span class="pr">5,000엔</span>+)');
-    }
-    function tail(hotelTm){
-      return [
-        row("d2_hotel", hotelTm, '숙소 들러 짐 정리', '네스트 호텔(역 남구 도보 4분) · 상온 선물은 캐리어에 넣고 문치로'),
-        row("d2_dinner", "20:40",
-          '焼肉むんち <span class="jp">(야키니쿠 문치)</span><span class="it-tag ok">확정</span><span class="paytag card">VISA·Master OK</span>',
-          '<b>20:30까지 도착</b>(20:40 예약 · 10분 전) · 4명 · 2H 무제한 음료 코스 1인 <span class="pr">6,500엔</span>(총 <span class="pr">26,000엔</span>) · 취소 마감 12/17 17:00',
-          null,
-          { href: "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E8%82%89%E3%82%80%E3%82%93%E3%81%A1+%E5%BA%83%E5%B3%B6", label: "📍 焼肉むんち(야키니쿠 문치 = 고기구이 문치) 지도 열기" })
-      ];
-    }
-
-    function city(peak, route){
-      var fast = (peak === "view"), jr = (route === "jr");
-      var arr = (peak === "peak") ? (jr ? "15:55" : "16:09") : (jr ? "15:04" : "14:51");
-      var rows = [row("d2_arrive", arr,
-        '原爆ドーム前 <span class="jp">(겐바쿠 도무 마에 = 원폭돔 앞)</span> 도착 <span class="jp">(전차 또는 JR+전차)</span>',
-        '紙屋町 <span class="jp">(가미야초 = 종이 가게 거리)</span> 하차도 같은 구역 · 4인 도보 이동')];
-      if (peak === "peak" && route === "tram") {
-        rows.push(lunch("16:35"));
-        rows.push(dome("17:45", '외관·공원 산책은 무료 · 자료관 내부는 16:30 매표 마감으로 <b>불가</b> · 야경 좋음'));
-        rows.push(castle("18:30"));
-        rows.push(shop("18:50"));
-        rows.push.apply(rows, tail("20:20"));
-      } else if (peak === "peak" && route === "jr") {
-        rows.push(lunch("16:05"));
-        rows.push(museum("16:25"));
-        rows.push(dome("17:35", '資料館에서 이어서 도보 3분 · 공원 산책 무료'));
-        rows.push(castle("18:20"));
-        rows.push(shop("18:50"));
-        rows.push.apply(rows, tail("20:20"));
-      } else if (peak === "view" && route === "tram") {
-        rows.push(lunch("15:00"));
-        rows.push(museum("16:20", '12월 16:30 이후는 현장 발권 마감(WEB 예약만) — <b>16:30 전 매표 필수</b> · 입장은 17:30까지 · 카드·현금 · <b>니노마루(16:00 입장 마감)를 보려면 점심을 15:40에 끝내고 성 외관부터</b>'));
-        rows.push(dome("17:25", '資料館에서 이어서 도보 3분 · 공원 산책 무료'));
-        rows.push(shop("18:00"));
-        rows.push.apply(rows, tail("20:00"));
-      } else {
-        rows.push(lunch("15:15"));
-        rows.push(museum("16:15", '12월 16:30 이후는 현장 발권 마감(WEB 예약만) — <b>16:30 전 매표 필수</b> · 입장은 17:30까지 · 카드·현금'));
-        rows.push(dome("17:25", '資料館에서 이어서 도보 3분 · 공원 산책 무료'));
-        rows.push(castle("18:00"));
-        rows.push(shop("18:20"));
-        rows.push.apply(rows, tail("20:00"));
-      }
-      return rows;
-    }
-
     var NOTES = {
       peak_tram: "시내 <b>16:09</b> 도착 — 자료관(16:30 매표)·니노마루(16:00) 모두 마감, 외관·야경·오코노미야키 중심",
       peak_jr: "시내 <b>15:55</b> 도착 — 자료관 내부 가능(16:30 매표 전), 니노마루는 빠듯해 외관만",
       view_tram: "시내 <b>14:51</b> 도착 — 점심 넉넉히, 자료관(16:30 매표 전)까지 여유 · 니노마루(16:00 마감)를 보려면 점심을 15:40에 끝내고 성부터",
       view_jr: "시내 <b>15:04</b> 도착 — 점심 + 자료관(16:15) + 성 외관까지 여유"
     };
-
+    var sets = wrap.querySelectorAll("ul.tl[data-combo]");
     function render(){
-      var rows = morning().concat(island(st.peak), back(st.route), city(st.peak, st.route));
-      tl.innerHTML = rows.join("");
-      if (window.ttSyncRebase) { window.ttSyncRebase("day2"); }
-      if (note) { note.innerHTML = NOTES[st.peak + "_" + st.route]; }
+      var key = st.peak + "_" + st.route;
+      Array.prototype.forEach.call(sets, function(ul){
+        if (ul.getAttribute("data-combo") === key) { ul.removeAttribute("hidden"); }
+        else { ul.setAttribute("hidden", ""); }
+      });
+      if (note) { note.innerHTML = NOTES[key]; }
       Array.prototype.forEach.call(document.querySelectorAll("[data-pick]"), function(b){
         b.setAttribute("aria-pressed", b.getAttribute("data-pick") === st.peak || b.getAttribute("data-pick") === st.route ? "true" : "false");
       });
-      if (window.planPaintAll) { window.planPaintAll(tl); }
+      if (window.planPaintAll) { window.planPaintAll(wrap); }
+      if (window.ttSyncRebase) { window.ttSyncRebase("day2"); }
       if (window.ttSyncApply) { window.ttSyncApply(); }
     }
-
     Array.prototype.forEach.call(document.querySelectorAll("[data-pick]"), function(b){
       b.addEventListener("click", function(){
         var p = b.getAttribute("data-pick");
@@ -4099,75 +3929,19 @@ var SHOP = {"stores":[{"kind":"돈키호테","ko":"돈키호테 핫초보리 니
         render();
       });
     });
-
     render();
   })();
   /* DAY2-JS-END */
 
-  /* DAY3-JS-BEGIN : 3일차 공항 A안(점심 먼저)/B안(체크인 먼저) */
+  /* DAY3-JS-BEGIN : 3일차 공항 A안(점심 먼저)/B안(체크인 먼저) — 정적 타임라인 안 표시 전환 */
   (function(){
-    var tl = document.getElementById("day3tl");
-    if (!tl) { return; }
+    var wrap = document.getElementById("day3tl");
+    if (!wrap) { return; }
     var note = document.getElementById("d3note");
     var sum = document.getElementById("d3sum");
     var KEY = "d3combo";
     var st = { plan: "A" };
     try { if ((localStorage.getItem(KEY) || "") === "B") { st.plan = "B"; } } catch(e){}
-
-    var MAP = {
-      d3_01: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E9%A7%85+ekie", label: "📍 ekie(에키에 = 역 빌딩) 2F おみやげ館(오미야게칸 = 기념품관) 지도"}],
-      d3_02: [{href: "https://www.google.com/maps/search/?api=1&query=NEST+HOTEL+HIROSHIMA+EKIMAE+3-11+Kojinmachi+Minami-ku", label: "📍 네스트 호텔(숙소) 지도"}],
-      d3_03: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E9%A7%85%E6%96%B0%E5%B9%B9%E7%B7%9A%E5%8F%A3", label: "🚌 히로시마역 新幹線口(신칸센구치 = 신칸센 출구) · 리무진 5번 홈 지도"}],
-      d3_04: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF", label: "📍 히로시마공항(広島空港 히로시마쿠-코-) 2F 국제선 출발 로비 지도"},
-                {href: "https://www.hij.airport.jp/terminal/index_2f.html", label: "🗺️ 히로시마공항 2F 플로어맵(공식 · 国際線 免税売店 19번)"}],
-      d3_05: [{href: "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%9B%E3%82%B9%E3%83%88+%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF%E5%BA%97", label: "📍 ロイヤルホスト 広島空港店(로이야루 호스토 = 로얄 호스트) 3F 지도"}],
-      d3_06: [{href: "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF", label: "🛬 히로시마 공항 広島空港(히로시마쿠-코- = 히로시마 공항) 2F 체크인 카운터 지도"}],
-      d3_07: [{href: "https://maps.google.com/?q=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF%202F%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%20%E5%85%8D%E7%A8%8E%E5%A3%B2%E5%BA%97", label: "🛫 히로시마공항 2F 免税売店(멘제이바이텐 = 면세점) 지도"}],
-      d3_08: []
-    };
-    var MENU = '<a class="btn maps sm" href="https://www.royalhost.jp/menu/images/261126_rcs_grand_breakfast_airport.pdf">📋 공식 메뉴판 PDF</a>';
-
-    var LIMO_TI = '리무진 (신칸센구치 5번 홈)<span class="paytag card">현금·카드 6종</span>';
-    var LIMO_TX = '<span class="pr">1,500엔</span> · 45~50분 · <b><span data-arr="d3_limo">12:10</span> 공항 도착</b> · 신칸센구치 발매기 카드 6종(Mastercard OK), <b>차내 터치는 Mastercard 불가</b> · 만석이면 다음 편';
-    var TAX_TI = '2F 免税手続端末 <span class="jp">(멘제이 테츠즈키 단마쓰 = 면세 수속 단말기)</span> 텍스리펀';
-    var TAX_TX = '<b>2F 국제선 출발 로비(체크인 카운터 앞) 키오스크 2대</b> · 여권 + <b>면세품 스캔</b> · <b>수하물 위탁 전에 먼저</b> · 2026-11-01 개정으로 <b>공항 현금 환급 불가</b>(카드·계좌 환급) · 같은 날·같은 매장 세전 5,000엔 이상';
-    var CHK_TI = '2F 제주항공 7C1618 체크인 · 수하물 위탁';
-    var CHK_TX = '마감 <b>15:15</b>(출발 60분 전) · 모바일 체크인 <b>14:45</b> 마감(출발 90분 전) · 위탁 15kg';
-    var LUNCH_TI = '3F ロイヤルホスト <span class="jp">(로이야루 호스토 = 로얄 호스트)</span> 점심<span class="paytag card">VISA·Master·IC·QR</span>';
-    var DF_TI = '출국심사 · 2F 免税売店 <span class="jp">(멘제이바이텐 = 면세점)</span><span class="paytag card">카드·PayPay</span>';
-    var GO_TI = '7C1618 히로시마 출발';
-
-    /* sid = plan_chk_* 키 (05 = 점심, 06 = 체크인 — A/B에서 순서만 바뀜) */
-    var ROWS = {
-      A: [
-        ["d3_01", "~10:40", 'ekie 2F おみやげ館 <span class="jp">(오미야게칸 = 기념품관)</span> 마무리 쇼핑<span class="paytag card">카드·면세</span>',
-          '짐은 프런트 보관 · <b>08:00 개점 → 10:40 마감</b> · 포켓몬센터 ekie 2F · 남은 선물·면세 영수증 정리', ""],
-        ["d3_02", "11:00", '체크아웃 · 호텔 출발',
-          '도보 4분 + 역 통과 4분 + 여유 → 11:10 <b>新幹線口 5번 홈</b> · 캐리어는 프런트에서 찾아서', ""],
-        ["d3_03", "11:20", LIMO_TI, LIMO_TX, ""],
-        ["d3_04", "12:20", TAX_TI, TAX_TX, ""],
-        ["d3_05", "12:35", LUNCH_TI,
-          '12:35~14:05 · <b>06:30~20:00 (L.O. 19:30)</b> · たちまち横丁(타치마치 요코초 = 즉석 골목) 구역 · 워크인 · 공항점 전용 그랜드 메뉴 · <b>14:05에 끝내고 14:15 체크인</b>', MENU],
-        ["d3_06", "14:15", CHK_TI, CHK_TX, ""],
-        ["d3_07", "15:00", DF_TI,
-          '15:00~15:35 · 사케 2병 + 위스키 1병 = 2.14L(<b>위스키 1병은 일행 몫</b>) · <b>15:40 탑승구</b>', ""],
-        ["d3_08", "16:15", GO_TI, '18:05 인천 도착 · 7C1618', ""]
-      ],
-      B: [
-        ["d3_01", "~10:40", '오전 쇼핑 · 카페 (짐은 프런트 보관)',
-          '체크아웃 11:00 뒤에도 <b>짐은 프런트</b> · ekie おみやげ館 08:00~ · 늦게 공항으로 가는 안', ""],
-        ["d3_02", "12:10", '호텔 복귀 · 출발',
-          '짐 찾고 도보 4분 + 역 통과 4분 → 12:25 <b>新幹線口 5번 홈</b>', ""],
-        ["d3_03", "12:40", LIMO_TI, LIMO_TX, ""],
-        ["d3_04", "13:35", TAX_TI, TAX_TX, ""],
-        ["d3_06", "14:15", CHK_TI, CHK_TX + ' · 14:15 접수라 점심은 14:35부터', ""],
-        ["d3_05", "14:35", LUNCH_TI,
-          '14:35~15:10 · <b>06:30~20:00 (L.O. 19:30)</b> · たちまち横丁(타치마치 요코초 = 즉석 골목) 구역 · 워크인 · <b>15:15 출국심사</b>로', MENU],
-        ["d3_07", "15:15", DF_TI,
-          '15:15~15:35 · 면세점 20분 · <b>15:40 탑승구</b> — 늦게 도착하면 이 안', ""],
-        ["d3_08", "16:15", GO_TI, '18:05 인천 도착 · 7C1618', ""]
-      ]
-    };
     var NOTE = {
       A: "A안 — 12:10 공항 도착 → 2F 텍스리펀 → 3F 로얄 호스트 점심(12:35~14:05) → 14:15 체크인 → 면세점 → 16:15 출발. <b>기본안</b>",
       B: "B안 — 12:40 리무진(13:30 도착) → 2F 텍스리펀 → 14:15 체크인 → 3F 점심(14:35~15:10) → 면세점 → 16:15. 오전을 더 쓰는 대신 점심이 짧습니다"
@@ -4176,39 +3950,22 @@ var SHOP = {"stores":[{"kind":"돈키호테","ko":"돈키호테 핫초보리 니
       A: "11:00 체크아웃 · 11:20 리무진 · 12:10 공항 · 16:15 출발",
       B: "오전 쇼핑 · 12:40 리무진 · 13:30 공항 · 16:15 출발"
     };
-
-    function ttBtn(sid){
-      return (sid === "d3_03") ? '<button type="button" class="btn maps sm ttbtn" data-open-tt="d3_limo">🕒 시간표</button>' : "";
-    }
-    function row(sid, tm, ti, tx, extra){
-      var list = MAP[sid] || [], tb = ttBtn(sid), h = "";
-      for (var i = 0; i < list.length; i++) {
-        var right = (i === 0) ? (tb + (extra || "")) : "";
-        h += '<div class="mapsrow' + (right ? " ttrow" : "") + '"><a class="btn maps sm" href="' + list[i].href + '">' + list[i].label + '</a>' + right + '</div>';
-      }
-      if (!list.length && (tb || extra)) { h += '<div class="mapsrow ttrow">' + tb + (extra || "") + '</div>'; }
-      return '<li data-sid="' + sid + '">'
-        + '<button type="button" class="plk" data-plan="plan_chk_' + sid + '" aria-pressed="false" aria-label="완료 표시">\u2713</button>'
-        + '<span class="tm">' + tm + '</span>'
-        + '<div class="ti">' + ti + '</div>'
-        + '<div class="tx">' + tx + '</div>'
-        + h + '</li>';
-    }
-
+    var sets = wrap.querySelectorAll("ul.tl[data-plan]");
     function render(){
-      var list = ROWS[st.plan] || ROWS.A, h = "";
-      for (var i = 0; i < list.length; i++) { h += row(list[i][0], list[i][1], list[i][2], list[i][3], list[i][4]); }
-      tl.innerHTML = h;
-      if (note) { note.innerHTML = NOTE[st.plan] || NOTE.A; }
-      if (sum) { sum.textContent = SUM[st.plan] || SUM.A; }
-      Array.prototype.forEach.call(document.querySelectorAll("[data-d3]"), function(b){
-        b.setAttribute("aria-pressed", b.getAttribute("data-d3") === st.plan ? "true" : "false");
+      var plan = st.plan;
+      Array.prototype.forEach.call(sets, function(ul){
+        if (ul.getAttribute("data-plan") === plan) { ul.removeAttribute("hidden"); }
+        else { ul.setAttribute("hidden", ""); }
       });
-      if (window.planPaintAll) { window.planPaintAll(tl); }
+      if (note) { note.innerHTML = NOTE[plan] || NOTE.A; }
+      if (sum) { sum.textContent = SUM[plan] || SUM.A; }
+      Array.prototype.forEach.call(document.querySelectorAll("[data-d3]"), function(b){
+        b.setAttribute("aria-pressed", b.getAttribute("data-d3") === plan ? "true" : "false");
+      });
+      if (window.planPaintAll) { window.planPaintAll(wrap); }
       if (window.ttSyncRebase) { window.ttSyncRebase("day3"); }
       if (window.ttSyncApply) { window.ttSyncApply(); }
     }
-
     Array.prototype.forEach.call(document.querySelectorAll("[data-d3]"), function(b){
       b.addEventListener("click", function(){
         var v = b.getAttribute("data-d3");
@@ -4217,7 +3974,6 @@ var SHOP = {"stores":[{"kind":"돈키호테","ko":"돈키호테 핫초보리 니
         render();
       });
     });
-
     render();
   })();
   /* DAY3-JS-END */
@@ -4315,7 +4071,7 @@ var SHOP = {"stores":[{"kind":"돈키호테","ko":"돈키호테 핫초보리 니
     }
     function lis(day){
       var box = document.querySelector('#tab-plan details[data-pgrp="' + day + '"]');
-      return box ? Array.prototype.slice.call(box.querySelectorAll(".tl > li")) : [];
+      return box ? Array.prototype.slice.call(box.querySelectorAll(".tl:not([hidden]) > li")) : [];
     }
     function sidOf(li){
       var s = li.getAttribute("data-sid");
@@ -4329,7 +4085,7 @@ var SHOP = {"stores":[{"kind":"돈키호테","ko":"돈키호테 핫초보리 니
     function baseOf(sid, li){
       if (BASE[sid]) { return BASE[sid]; }
       var tm = li ? li.querySelector(".tm") : null;
-      var txt = tm ? String(tm.textContent) : "";
+      var txt = tm ? String(tm.getAttribute("data-tmbase") || tm.textContent) : "";
       BASE[sid] = { pre: txt.indexOf("~") > -1 ? "~" : "", min: pmin(txt) };
       return BASE[sid];
     }
