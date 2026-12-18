@@ -194,6 +194,8 @@
   #ttModal .tt-links{display:flex;flex-direction:column;gap:7px;margin:12px 0 0}
   #ttModal .tt-links .btn.maps{font-size:12px;padding:9px 10px;border-radius:10px;text-align:center;white-space:normal;line-height:1.3}
   #ttModal .tt-src{font-size:10.5px;color:var(--ink-3);line-height:1.5;margin:10px 0 0}
+  #ttModal .tt-links[hidden]{display:none}
+  #ttModal .tt-src[hidden]{display:none}
 
   /* Day 2 선택 (로프웨이 · 시내 복귀) */
   .d2pick{margin:2px 0 12px;padding:9px 10px 8px;border:1px solid var(--line);border-radius:12px;background:var(--card-2)}
@@ -2401,7 +2403,53 @@
 
 <div class="mz" id="ttModal" hidden role="dialog" aria-modal="true" aria-label="구간 시간표">
   <div class="mz-bar"><b id="ttTitle">🕒 시간표</b><button class="mz-x" type="button" id="ttClose">닫기 ✕</button></div>
-  <div class="mz-scroll" id="ttBody"></div>
+  <div class="mz-scroll" id="ttBody">
+    <div class="ttwrap">
+      <div id="ttDyn"></div>
+      <div class="tt-links" data-tt-links="d1_airport_bus" hidden>
+        <a class="btn maps" href="https://www.hij.airport.jp/access/timetable/8.html">🛬 히로시마공항 공식 리무진 시간표</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF&amp;destination=%E8%A5%BF%E6%9D%A1%E9%A7%85&amp;travelmode=transit">🗺️ 구글 지도 대중교통 (공항 → 西条駅)</a>
+      </div>
+      <div class="tt-links" data-tt-links="d1_jr" hidden>
+        <a class="btn maps" href="https://timetable.jr-odekake.net/">🚄 JRおでかけネット(오데카케 넷토 = JR 서일본 열차 안내)</a>
+        <a class="btn maps" href="https://transit.yahoo.co.jp/search/result/%E8%A5%BF%E6%9D%A1-%E5%BA%83%E5%B3%B6%E9%A7%85">🕒 Yahoo!路線情報(로센조-호- = 노선정보) 西条 → 広島</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E8%A5%BF%E6%9D%A1%E9%A7%85&amp;destination=%E5%BA%83%E5%B3%B6%E9%A7%85&amp;travelmode=transit">🗺️ 구글 지도 대중교통 (西条駅 → 広島駅)</a>
+      </div>
+      <div class="tt-links" data-tt-links="d2_tram" hidden>
+        <a class="btn maps" href="https://www.hiroden.co.jp/train/pdf/r02.pdf">🚋 히로덴 2호선 공식 시각표 (PDF · 2026-03-28 개정)</a>
+        <a class="btn maps" href="https://www.hiroden.co.jp/cgi-bin/psearch.cgi">🕒 히로덴 전차 시각 검색 (날짜·시간대별)</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%BA%83%E5%B3%B6%E9%A7%85&amp;destination=%E5%BA%83%E9%9B%BB%E5%AE%AE%E5%B3%B6%E5%8F%A3&amp;travelmode=transit">🗺️ 구글 지도 대중교통 (広島駅 → 広電宮島口)</a>
+      </div>
+      <div class="tt-links" data-tt-links="d2_ferry" hidden>
+        <a class="btn maps" href="https://miyajima-matsudai.co.jp/schedule.html">⛴️ 宮島松大汽船 공식 운항 다이아</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%AE%AE%E5%B3%B6%E6%9D%BE%E5%A4%A7%E6%B1%BD%E8%88%B9&amp;destination=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE&amp;travelmode=transit">🗺️ 구글 지도 (마쓰다이 선착장 → 厳島神社)</a>
+      </div>
+      <div class="tt-links" data-tt-links="d2_ropeway" hidden>
+        <a class="btn maps" href="https://miyajima-ropeway.info/access/">🚡 宮島ロープウエー 공식 무료 셔틀 시간표</a>
+        <a class="btn maps" href="https://miyajima-ropeway.info/">🚡 오늘의 운행 안내 (운휴·예약 필요일)</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%AE%AE%E5%B3%B6%E6%A1%9C%E6%A9%8B&amp;destination=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC+%E7%B4%85%E8%91%89%E8%B0%B7%E9%A7%85&amp;travelmode=walking">🗺️ 구글 지도 도보 (宮島桟橋 → 紅葉谷駅)</a>
+      </div>
+      <div class="tt-links" data-tt-links="d2_return_tram" hidden>
+        <a class="btn maps" href="https://www.hiroden.co.jp/train/pdf/r02.pdf">🚋 히로덴 2호선 공식 시각표 (PDF · 복귀 방향 포함)</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%BA%83%E9%9B%BB%E5%AE%AE%E5%B3%B6%E5%8F%A3&amp;destination=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0%E5%89%8D&amp;travelmode=transit">🗺️ 구글 지도 대중교통 (広電宮島口 → 原爆ドーム前)</a>
+      </div>
+      <div class="tt-links" data-tt-links="d2_return_jr" hidden>
+        <a class="btn maps" href="https://transit.yahoo.co.jp/timetable/27420/1990">🕒 Yahoo!路線情報 宮島口駅 시간표 (平日/土休)</a>
+        <a class="btn maps" href="https://timetable.jr-odekake.net/">🚄 JRおでかけネット 열차 시간표</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%AE%AE%E5%B3%B6%E5%8F%A3%E9%A7%85&amp;destination=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0%E5%89%8D&amp;travelmode=transit">🗺️ 구글 지도 대중교통 (JR宮島口 → 原爆ドーム前)</a>
+      </div>
+      <div class="tt-links" data-tt-links="d2_shopping" hidden>
+        <a class="btn maps" href="https://www.hiroden.co.jp/train/pdf/r02.pdf">🚋 히로덴 2호선 공식 시각표 (八丁堀·本通 시각)</a>
+        <a class="btn maps" href="https://www.hiroden.co.jp/cgi-bin/psearch.cgi">🕒 히로덴 전차 시각 검색</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%85%AB%E4%B8%81%E5%A0%80&amp;destination=%E5%BA%83%E5%B3%B6%E9%A7%85&amp;travelmode=transit">🗺️ 구글 지도 대중교통 (八丁堀 → 広島駅)</a>
+      </div>
+      <div class="tt-links" data-tt-links="d3_limo" hidden>
+        <a class="btn maps" href="https://www.hij.airport.jp/access/timetable/2.html">🛬 히로시마공항 공식 리무진 시간표 (広島駅新幹線口 ⇔ 空港)</a>
+        <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%BA%83%E5%B3%B6%E9%A7%85%E6%96%B0%E5%B9%B9%E7%B7%9A%E5%8F%A3&amp;destination=%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF&amp;travelmode=transit">🗺️ 구글 지도 대중교통 (新幹線口 → 空港)</a>
+      </div>
+      <p class="tt-src" id="ttSrc" hidden></p>
+    </div>
+  </div>
 </div>
 
 <div class="mz jp" id="jpModal" hidden role="dialog" aria-modal="true" aria-label="일본어 큰 글씨 보기">
@@ -2416,12 +2464,12 @@
 
 
 <script>
-/* ===== 미니앱 현재 상태 시드 (2026-12-18T10:22:00+09:00) =====
+/* ===== 미니앱 현재 상태 시드 (2026-12-18T11:18:00+09:00) =====
    미니앱 「히로시마 여행」에 저장된 체크·별표 상태를 웹 버전의 시작값으로 채웁니다.
    이미 값을 가진 키(사용자가 웹에서 바꾼 값)는 건드리지 않습니다. */
 (function(){
   "use strict";
-  var SEED_V = "2026-12-18T10:22:00+09:00";
+  var SEED_V = "2026-12-18T11:18:00+09:00";
   var SEED = {"chk_adapter":"0","chk_battery":"0","chk_costco":"1","conv_chk_morinaga":"0","conv_chk_morozoff":"0","conv_chk_shirabara":"0","d1course":"hakubotan","d2combo":"peak_tram","d2course":"miyajima","jelly_chk_kaldi_moka":"0","milk_chk_chichiyasu":"0","plan_chk_d1_01":"1","plan_chk_d1_02":"1","plan_chk_d1_03":"1","plan_chk_d1_04":"1","plan_chk_d1_05":"1","plan_chk_d1_06":"1","plan_chk_d1_07":"1","plan_chk_d1_08":"1","plan_chk_d1_09":"1","plan_chk_d1_10":"1","plan_chk_d1_11":"1","plan_chk_d1_12":"1","plan_chk_d1_13":"1","plan_chk_d1_14":"1","plan_chk_d1_15":"1","plan_chk_d1_16":"1","plan_chk_d1_17":"1","plan_chk_d1_18":"1","plan_chk_d1_19":"1","plan_chk_d1_20":"1","plan_chk_d1_21":"1","plan_chk_d2_depart":"1","plan_chk_d2_tram":"1","shop_chk_costco-truffle":"0","shop_chk_df-buttersand":"0","shop_chk_df-chocola":"0","shop_chk_df-financier":"0","shop_chk_df-namamomiji":"0","shop_chk_df-nishikido":"0","shop_chk_df-otona":"0","shop_chk_df-pudding":"0","shop_chk_sake-hakubotan-mannengura":"0","shop_chk_sake-hakubotan-yusei":"1","star_chk_conv_chk_morinaga":"1","star_chk_conv_chk_morozoff":"1","star_chk_conv_chk_shirabara":"1","star_chk_jelly_chk_emial":"1","star_chk_jelly_chk_glico":"1","star_chk_jelly_chk_kaldi_moka":"1","star_chk_jelly_chk_lawson":"1","star_chk_milk_chk_chichiyasu":"1","star_chk_shop_chk_costco-hardbite":"1","star_chk_shop_chk_costco-smore":"1","star_chk_shop_chk_costco-truffle":"1","star_chk_shop_chk_daiichi-sankyo":"1","star_chk_shop_chk_df-buttersand":"1","star_chk_shop_chk_df-chocola":"1","star_chk_shop_chk_df-financier":"1","star_chk_shop_chk_df-namamomiji":"1","star_chk_shop_chk_df-nishikido":"1","star_chk_shop_chk_df-otona":"1","star_chk_shop_chk_df-pudding":"1","star_chk_shop_chk_home-pie":"1","star_chk_shop_chk_jagariko":"1","star_chk_shop_chk_kakkonto":"1","star_chk_shop_chk_loxonin-s-tape":"1","star_chk_shop_chk_nobinobi-salon-ship":"1","star_chk_shop_chk_ochazuke-sake":"1","star_chk_shop_chk_ohta-isan-a":"1","star_chk_shop_chk_sake-hakubotan-yusei":"1","star_chk_shop_chk_stopper-ex":"0"};
   var MAP_KEY = "hiro_web_seed_map";
   /* 10:03 전차 반영(2026-12-18 10:20) — 예전 09:22 선택값만 1회 정리 */
@@ -2879,12 +2927,15 @@
       h += '<p class="ttpk-msg" id="ttpkMsg"></p></div>';
       return h;
     }
-    function linksHtml(links){
-      var h = "";
-      for (var i = 0; i < links.length; i++) {
-        h += '<a class="btn maps" href="' + links[i].href + '">' + links[i].label + '</a>';
+    /* 링크는 파일에 정적으로 적힌 <a href> 만 피클 앱이 연다.
+       시간표별 링크는 #ttModal HTML 안의 .tt-links[data-tt-links] 에 미리 적어 두고 hidden 만 바꾼다. */
+    var dynBox = document.getElementById("ttDyn");
+    var srcEl = document.getElementById("ttSrc");
+    var linkGroups = mEl.querySelectorAll(".tt-links[data-tt-links]");
+    function showTTLinks(key){
+      for (var i = 0; i < linkGroups.length; i++) {
+        linkGroups[i].hidden = (linkGroups[i].getAttribute("data-tt-links") !== key);
       }
-      return h;
     }
     var curKey = null;
     function openTT(key){
@@ -2892,8 +2943,7 @@
       if (!d) { return; }
       curKey = key;
       if (ttl) { ttl.textContent = "🕒 " + d.short; }
-      var h = '<div class="ttwrap">'
-        + '<div class="tt-kick">' + d.kick + '</div>'
+      var h = '<div class="tt-kick">' + d.kick + '</div>'
         + '<h3>' + d.title + '</h3>'
         + '<p class="tt-meta">' + d.meta + '</p>'
         + '<table class="mtable"><thead><tr>';
@@ -2901,10 +2951,9 @@
       h += '</tr></thead><tbody>' + rowsHtml(d.rows, key, d.head.length) + '</tbody></table>';
       h += pickHtml(key);
       if (d.note) { h += '<div class="tt-note">' + d.note + '</div>'; }
-      if (d.links && d.links.length) { h += '<div class="tt-links">' + linksHtml(d.links) + '</div>'; }
-      if (d.src) { h += '<p class="tt-src">' + d.src + '</p>'; }
-      h += '</div>';
-      body.innerHTML = h;
+      dynBox.innerHTML = h;
+      showTTLinks(key);
+      if (srcEl) { srcEl.textContent = d.src || ""; srcEl.hidden = !d.src; }
       body.scrollTop = 0;
       mEl.hidden = false;
     }
